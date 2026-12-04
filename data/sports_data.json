@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-03T08:07:18.988903-05:00",
-  "date_label": "Thursday, December 03, 2026",
+  "generated_at": "2026-12-04T13:36:34.646755-05:00",
+  "date_label": "Friday, December 04, 2026",
   "leagues": {
     "mlb": {
       "yesterday": {
-        "date": "2026-12-02",
+        "date": "2026-12-03",
         "games": []
       },
       "standings": {
@@ -975,18 +975,18 @@
     },
     "nhl": {
       "yesterday": {
-        "date": "2026-12-02",
+        "date": "2026-12-03",
         "games": [
           {
-            "game_id": "2026020445",
+            "game_id": "2026020448",
             "away_team": {
-              "abbr": "TBL",
-              "name": "Tampa Bay Lightning",
+              "abbr": "FLA",
+              "name": "Florida Panthers",
               "score": 2
             },
             "home_team": {
-              "abbr": "MTL",
-              "name": "Montréal Canadiens",
+              "abbr": "TOR",
+              "name": "Toronto Maple Leafs",
               "score": 1
             },
             "status": "Final",
@@ -997,78 +997,78 @@
                 "home": []
               },
               "shots": {
-                "away": 19,
-                "home": 23
+                "away": 24,
+                "home": 29
               },
               "goalies": [
                 {
-                  "team": "TBL",
-                  "name": "D. Hildeby",
+                  "team": "FLA",
+                  "name": "J. Markstrom",
+                  "saves": 28,
+                  "shots": 29,
+                  "save_pct": 0.966
+                },
+                {
+                  "team": "FLA",
+                  "name": "A. Schmid",
                   "saves": 0,
                   "shots": 0,
                   "save_pct": 0.0
                 },
                 {
-                  "team": "TBL",
-                  "name": "A. Vasilevskiy",
+                  "team": "TOR",
+                  "name": "A. Stolarz",
+                  "saves": 0,
+                  "shots": 0,
+                  "save_pct": 0.0
+                },
+                {
+                  "team": "TOR",
+                  "name": "S. Bobrovsky",
                   "saves": 22,
-                  "shots": 23,
-                  "save_pct": 0.957
-                },
-                {
-                  "team": "MTL",
-                  "name": "J. Fowler",
-                  "saves": 17,
-                  "shots": 19,
-                  "save_pct": 0.895
-                },
-                {
-                  "team": "MTL",
-                  "name": "J. Dobes",
-                  "saves": 0,
-                  "shots": 0,
-                  "save_pct": 0.0
+                  "shots": 24,
+                  "save_pct": 0.917
                 }
               ],
               "scorers": [
                 {
-                  "team": "TBL",
-                  "name": "S. O'Reilly",
+                  "team": "FLA",
+                  "name": "B. Marchand",
                   "goals": 1,
                   "assists": 0,
                   "points": 1
                 },
                 {
-                  "team": "TBL",
-                  "name": "L. Mercuri",
+                  "team": "FLA",
+                  "name": "S. Jones",
                   "goals": 1,
                   "assists": 0,
                   "points": 1
                 },
                 {
-                  "team": "MTL",
-                  "name": "J. Slafkovský",
+                  "team": "TOR",
+                  "name": "A. Matthews",
                   "goals": 1,
                   "assists": 0,
                   "points": 1
                 },
                 {
-                  "team": "TBL",
-                  "name": "B. Point",
+                  "team": "FLA",
+                  "name": "S. Bennett",
                   "goals": 0,
                   "assists": 1,
                   "points": 1
                 },
                 {
-                  "team": "TBL",
-                  "name": "S. Sabourin",
+                  "team": "FLA",
+                  "name": "M. Tkachuk",
                   "goals": 0,
                   "assists": 1,
                   "points": 1
                 },
                 {
-                  "team": "TBL",
-                  "name": "J. Guentzel",
+                  "team": "TOR",
+                  "name": "G. McKenna",
                   "goals": 0,
                   "assists": 1,
                   "points": 1
@@ -1077,15 +1077,312 @@
             }
           },
           {
-            "game_id": "2026020446",
+            "game_id": "2026020449",
             "away_team": {
-              "abbr": "PIT",
-              "name": "Pittsburgh Penguins",
+              "abbr": "NJD",
+              "name": "New Jersey Devils",
+              "score": 5
+            },
+            "home_team": {
+              "abbr": "OTT",
+              "name": "Ottawa Senators",
+              "score": 1
+            },
+            "status": "Final",
+            "periods": 3,
+            "box_score": {
+              "line_score": {
+                "away": [],
+                "home": []
+              },
+              "shots": {
+                "away": 22,
+                "home": 26
+              },
+              "goalies": [
+                {
+                  "team": "NJD",
+                  "name": "J. Allen",
+                  "saves": 0,
+                  "shots": 0,
+                  "save_pct": 0.0
+                },
+                {
+                  "team": "NJD",
+                  "name": "C. Hellebuyck",
+                  "saves": 25,
+                  "shots": 26,
+                  "save_pct": 0.962
+                },
+                {
+                  "team": "OTT",
+                  "name": "S. Ersson",
+                  "saves": 0,
+                  "shots": 0,
+                  "save_pct": 0.0
+                },
+                {
+                  "team": "OTT",
+                  "name": "L. Ullmark",
+                  "saves": 17,
+                  "shots": 21,
+                  "save_pct": 0.81
+                }
+              ],
+              "scorers": [
+                {
+                  "team": "NJD",
+                  "name": "A. Gritsyuk",
+                  "goals": 1,
+                  "assists": 1,
+                  "points": 2
+                },
+                {
+                  "team": "NJD",
+                  "name": "J. Hughes",
+                  "goals": 1,
+                  "assists": 1,
+                  "points": 2
+                },
+                {
+                  "team": "NJD",
+                  "name": "N. Hischier",
+                  "goals": 1,
+                  "assists": 0,
+                  "points": 1
+                },
+                {
+                  "team": "NJD",
+                  "name": "C. Brown",
+                  "goals": 1,
+                  "assists": 0,
+                  "points": 1
+                },
+                {
+                  "team": "NJD",
+                  "name": "T. Meier",
+                  "goals": 1,
+                  "assists": 0,
+                  "points": 1
+                },
+                {
+                  "team": "OTT",
+                  "name": "S. Pinto",
+                  "goals": 1,
+                  "assists": 0,
+                  "points": 1
+                }
+              ]
+            }
+          },
+          {
+            "game_id": "2026020450",
+            "away_team": {
+              "abbr": "COL",
+              "name": "Colorado Avalanche",
+              "score": 4
+            },
+            "home_team": {
+              "abbr": "DET",
+              "name": "Detroit Red Wings",
+              "score": 0
+            },
+            "status": "Final",
+            "periods": 3,
+            "box_score": {
+              "line_score": {
+                "away": [],
+                "home": []
+              },
+              "shots": {
+                "away": 25,
+                "home": 32
+              },
+              "goalies": [
+                {
+                  "team": "COL",
+                  "name": "M. Blackwood",
+                  "saves": 0,
+                  "shots": 0,
+                  "save_pct": 0.0
+                },
+                {
+                  "team": "COL",
+                  "name": "S. Wedgewood",
+                  "saves": 32,
+                  "shots": 32,
+                  "save_pct": 1.0
+                },
+                {
+                  "team": "DET",
+                  "name": "J. Gibson",
+                  "saves": 0,
+                  "shots": 0,
+                  "save_pct": 0.0
+                },
+                {
+                  "team": "DET",
+                  "name": "D. Tarasov",
+                  "saves": 21,
+                  "shots": 25,
+                  "save_pct": 0.84
+                }
+              ],
+              "scorers": [
+                {
+                  "team": "COL",
+                  "name": "S. Malinski",
+                  "goals": 0,
+                  "assists": 3,
+                  "points": 3
+                },
+                {
+                  "team": "COL",
+                  "name": "N. Roy",
+                  "goals": 0,
+                  "assists": 2,
+                  "points": 2
+                },
+                {
+                  "team": "COL",
+                  "name": "P. Kelly",
+                  "goals": 0,
+                  "assists": 2,
+                  "points": 2
+                },
+                {
+                  "team": "COL",
+                  "name": "L. O'Connor",
+                  "goals": 1,
+                  "assists": 0,
+                  "points": 1
+                },
+                {
+                  "team": "COL",
+                  "name": "A. Beckman",
+                  "goals": 1,
+                  "assists": 0,
+                  "points": 1
+                },
+                {
+                  "team": "COL",
+                  "name": "A. Lehkonen",
+                  "goals": 1,
+                  "assists": 0,
+                  "points": 1
+                }
+              ]
+            }
+          },
+          {
+            "game_id": "2026020451",
+            "away_team": {
+              "abbr": "SJS",
+              "name": "San Jose Sharks",
               "score": 3
             },
             "home_team": {
-              "abbr": "STL",
-              "name": "St. Louis Blues",
+              "abbr": "NYR",
+              "name": "New York Rangers",
+              "score": 10
+            },
+            "status": "Final",
+            "periods": 3,
+            "box_score": {
+              "line_score": {
+                "away": [],
+                "home": []
+              },
+              "shots": {
+                "away": 25,
+                "home": 30
+              },
+              "goalies": [
+                {
+                  "team": "SJS",
+                  "name": "Y. Askarov",
+                  "saves": 5,
+                  "shots": 8,
+                  "save_pct": 0.625
+                },
+                {
+                  "team": "SJS",
+                  "name": "A. Nedeljkovic",
+                  "saves": 15,
+                  "shots": 22,
+                  "save_pct": 0.682
+                },
+                {
+                  "team": "NYR",
+                  "name": "D. Garand",
+                  "saves": 22,
+                  "shots": 25,
+                  "save_pct": 0.88
+                },
+                {
+                  "team": "NYR",
+                  "name": "J. Korpisalo",
+                  "saves": 0,
+                  "shots": 0,
+                  "save_pct": 0.0
+                }
+              ],
+              "scorers": [
+                {
+                  "team": "NYR",
+                  "name": "J. Miller",
+                  "goals": 2,
+                  "assists": 3,
+                  "points": 5
+                },
+                {
+                  "team": "NYR",
+                  "name": "A. Lafrenière",
+                  "goals": 1,
+                  "assists": 4,
+                  "points": 5
+                },
+                {
+                  "team": "NYR",
+                  "name": "W. Cuylle",
+                  "goals": 2,
+                  "assists": 1,
+                  "points": 3
+                },
+                {
+                  "team": "NYR",
+                  "name": "M. Zibanejad",
+                  "goals": 2,
+                  "assists": 1,
+                  "points": 3
+                },
+                {
+                  "team": "SJS",
+                  "name": "A. Wennberg",
+                  "goals": 1,
+                  "assists": 2,
+                  "points": 3
+                },
+                {
+                  "team": "SJS",
+                  "name": "M. Celebrini",
+                  "goals": 1,
+                  "assists": 1,
+                  "points": 2
+                }
+              ]
+            }
+          },
+          {
+            "game_id": "2026020453",
+            "away_team": {
+              "abbr": "CBJ",
+              "name": "Columbus Blue Jackets",
+              "score": 3
+            },
+            "home_team": {
+              "abbr": "CAR",
+              "name": "Carolina Hurricanes",
               "score": 2
             },
             "status": "Final",
@@ -1097,77 +1394,77 @@
               },
               "shots": {
                 "away": 28,
-                "home": 22
+                "home": 42
               },
               "goalies": [
                 {
-                  "team": "PIT",
-                  "name": "S. Murashov",
+                  "team": "CBJ",
+                  "name": "C. Talbot",
                   "saves": 0,
                   "shots": 0,
                   "save_pct": 0.0
                 },
                 {
-                  "team": "PIT",
-                  "name": "A. Silovs",
-                  "saves": 20,
-                  "shots": 22,
-                  "save_pct": 0.909
+                  "team": "CBJ",
+                  "name": "J. Greaves",
+                  "saves": 40,
+                  "shots": 42,
+                  "save_pct": 0.952
                 },
                 {
-                  "team": "STL",
-                  "name": "J. Hofer",
+                  "team": "CAR",
+                  "name": "B. Bussi",
+                  "saves": 0,
+                  "shots": 0,
+                  "save_pct": 0.0
+                },
+                {
+                  "team": "CAR",
+                  "name": "P. Kochetkov",
                   "saves": 25,
                   "shots": 28,
                   "save_pct": 0.893
-                },
-                {
-                  "team": "STL",
-                  "name": "J. Binnington",
-                  "saves": 0,
-                  "shots": 0,
-                  "save_pct": 0.0
                 }
               ],
               "scorers": [
                 {
-                  "team": "PIT",
-                  "name": "E. Malkin",
+                  "team": "CBJ",
+                  "name": "K. Johnson",
                   "goals": 1,
                   "assists": 1,
                   "points": 2
                 },
                 {
-                  "team": "PIT",
-                  "name": "B. Kindel",
-                  "goals": 1,
-                  "assists": 1,
-                  "points": 2
-                },
-                {
-                  "team": "PIT",
-                  "name": "S. Stastney",
+                  "team": "CBJ",
+                  "name": "C. Coyle",
                   "goals": 1,
                   "assists": 0,
                   "points": 1
                 },
                 {
-                  "team": "STL",
-                  "name": "J. Neighbours",
+                  "team": "CBJ",
+                  "name": "M. Knies",
                   "goals": 1,
                   "assists": 0,
                   "points": 1
                 },
                 {
-                  "team": "STL",
-                  "name": "C. Parayko",
+                  "team": "CAR",
+                  "name": "S. Jarvis",
                   "goals": 1,
                   "assists": 0,
                   "points": 1
                 },
                 {
-                  "team": "PIT",
-                  "name": "R. Rakell",
+                  "team": "CAR",
+                  "name": "S. Walker",
+                  "goals": 1,
+                  "assists": 0,
+                  "points": 1
+                },
+                {
+                  "team": "CBJ",
+                  "name": "C. Sillinger",
                   "goals": 0,
                   "assists": 1,
                   "points": 1
@@ -1176,19 +1473,613 @@
             }
           },
           {
-            "game_id": "2026020447",
+            "game_id": "2026020452",
             "away_team": {
-              "abbr": "WPG",
-              "name": "Winnipeg Jets",
+              "abbr": "NYI",
+              "name": "New York Islanders",
+              "score": 3
+            },
+            "home_team": {
+              "abbr": "PHI",
+              "name": "Philadelphia Flyers",
+              "score": 2
+            },
+            "status": "Final",
+            "periods": 3,
+            "box_score": {
+              "line_score": {
+                "away": [],
+                "home": []
+              },
+              "shots": {
+                "away": 22,
+                "home": 36
+              },
+              "goalies": [
+                {
+                  "team": "NYI",
+                  "name": "I. Sorokin",
+                  "saves": 34,
+                  "shots": 36,
+                  "save_pct": 0.944
+                },
+                {
+                  "team": "NYI",
+                  "name": "S. Varlamov",
+                  "saves": 0,
+                  "shots": 0,
+                  "save_pct": 0.0
+                },
+                {
+                  "team": "PHI",
+                  "name": "J. Woll",
+                  "saves": 19,
+                  "shots": 22,
+                  "save_pct": 0.864
+                },
+                {
+                  "team": "PHI",
+                  "name": "D. Vladar",
+                  "saves": 0,
+                  "shots": 0,
+                  "save_pct": 0.0
+                }
+              ],
+              "scorers": [
+                {
+                  "team": "NYI",
+                  "name": "C. Cizikas",
+                  "goals": 1,
+                  "assists": 0,
+                  "points": 1
+                },
+                {
+                  "team": "NYI",
+                  "name": "S. Holmstrom",
+                  "goals": 1,
+                  "assists": 0,
+                  "points": 1
+                },
+                {
+                  "team": "NYI",
+                  "name": "T. DeAngelo",
+                  "goals": 1,
+                  "assists": 0,
+                  "points": 1
+                },
+                {
+                  "team": "PHI",
+                  "name": "M. Michkov",
+                  "goals": 1,
+                  "assists": 0,
+                  "points": 1
+                },
+                {
+                  "team": "PHI",
+                  "name": "O. Tippett",
+                  "goals": 1,
+                  "assists": 0,
+                  "points": 1
+                },
+                {
+                  "team": "NYI",
+                  "name": "J. Pageau",
+                  "goals": 0,
+                  "assists": 1,
+                  "points": 1
+                }
+              ]
+            }
+          },
+          {
+            "game_id": "2026020454",
+            "away_team": {
+              "abbr": "CHI",
+              "name": "Chicago Blackhawks",
+              "score": 0
+            },
+            "home_team": {
+              "abbr": "NSH",
+              "name": "Nashville Predators",
+              "score": 6
+            },
+            "status": "Final",
+            "periods": 3,
+            "box_score": {
+              "line_score": {
+                "away": [],
+                "home": []
+              },
+              "shots": {
+                "away": 11,
+                "home": 34
+              },
+              "goalies": [
+                {
+                  "team": "CHI",
+                  "name": "S. Knight",
+                  "saves": 12,
+                  "shots": 17,
+                  "save_pct": 0.706
+                },
+                {
+                  "team": "CHI",
+                  "name": "D. Commesso",
+                  "saves": 16,
+                  "shots": 17,
+                  "save_pct": 0.941
+                },
+                {
+                  "team": "NSH",
+                  "name": "J. Annunen",
+                  "saves": 0,
+                  "shots": 0,
+                  "save_pct": 0.0
+                },
+                {
+                  "team": "NSH",
+                  "name": "J. Saros",
+                  "saves": 11,
+                  "shots": 11,
+                  "save_pct": 1.0
+                }
+              ],
+              "scorers": [
+                {
+                  "team": "NSH",
+                  "name": "S. Stamkos",
+                  "goals": 2,
+                  "assists": 1,
+                  "points": 3
+                },
+                {
+                  "team": "NSH",
+                  "name": "R. O'Reilly",
+                  "goals": 0,
+                  "assists": 3,
+                  "points": 3
+                },
+                {
+                  "team": "NSH",
+                  "name": "J. Marchessault",
+                  "goals": 2,
+                  "assists": 0,
+                  "points": 2
+                },
+                {
+                  "team": "NSH",
+                  "name": "M. Bourque",
+                  "goals": 0,
+                  "assists": 2,
+                  "points": 2
+                },
+                {
+                  "team": "NSH",
+                  "name": "B. Skjei",
+                  "goals": 0,
+                  "assists": 2,
+                  "points": 2
+                },
+                {
+                  "team": "NSH",
+                  "name": "R. Colton",
+                  "goals": 1,
+                  "assists": 0,
+                  "points": 1
+                }
+              ]
+            }
+          },
+          {
+            "game_id": "2026020455",
+            "away_team": {
+              "abbr": "BUF",
+              "name": "Buffalo Sabres",
+              "score": 4
+            },
+            "home_team": {
+              "abbr": "CGY",
+              "name": "Calgary Flames",
+              "score": 0
+            },
+            "status": "Final",
+            "periods": 3,
+            "box_score": {
+              "line_score": {
+                "away": [],
+                "home": []
+              },
+              "shots": {
+                "away": 23,
+                "home": 35
+              },
+              "goalies": [
+                {
+                  "team": "BUF",
+                  "name": "U. Luukkonen",
+                  "saves": 35,
+                  "shots": 35,
+                  "save_pct": 1.0
+                },
+                {
+                  "team": "BUF",
+                  "name": "A. Lyon",
+                  "saves": 0,
+                  "shots": 0,
+                  "save_pct": 0.0
+                },
+                {
+                  "team": "CGY",
+                  "name": "D. Cooley",
+                  "saves": 0,
+                  "shots": 0,
+                  "save_pct": 0.0
+                },
+                {
+                  "team": "CGY",
+                  "name": "D. Wolf",
+                  "saves": 19,
+                  "shots": 23,
+                  "save_pct": 0.826
+                }
+              ],
+              "scorers": [
+                {
+                  "team": "BUF",
+                  "name": "M. Samuelsson",
+                  "goals": 2,
+                  "assists": 0,
+                  "points": 2
+                },
+                {
+                  "team": "BUF",
+                  "name": "Z. Benson",
+                  "goals": 1,
+                  "assists": 0,
+                  "points": 1
+                },
+                {
+                  "team": "BUF",
+                  "name": "R. McLeod",
+                  "goals": 1,
+                  "assists": 0,
+                  "points": 1
+                },
+                {
+                  "team": "BUF",
+                  "name": "J. Zucker",
+                  "goals": 0,
+                  "assists": 1,
+                  "points": 1
+                },
+                {
+                  "team": "BUF",
+                  "name": "J.Kulich",
+                  "goals": 0,
+                  "assists": 1,
+                  "points": 1
+                },
+                {
+                  "team": "BUF",
+                  "name": "T. Thompson",
+                  "goals": 0,
+                  "assists": 1,
+                  "points": 1
+                }
+              ]
+            }
+          },
+          {
+            "game_id": "2026020456",
+            "away_team": {
+              "abbr": "WSH",
+              "name": "Washington Capitals",
+              "score": 2
+            },
+            "home_team": {
+              "abbr": "EDM",
+              "name": "Edmonton Oilers",
+              "score": 4
+            },
+            "status": "Final",
+            "periods": 3,
+            "box_score": {
+              "line_score": {
+                "away": [],
+                "home": []
+              },
+              "shots": {
+                "away": 33,
+                "home": 31
+              },
+              "goalies": [
+                {
+                  "team": "WSH",
+                  "name": "L. Thompson",
+                  "saves": 27,
+                  "shots": 30,
+                  "save_pct": 0.9
+                },
+                {
+                  "team": "WSH",
+                  "name": "C. Lindgren",
+                  "saves": 0,
+                  "shots": 0,
+                  "save_pct": 0.0
+                },
+                {
+                  "team": "EDM",
+                  "name": "D. Levi",
+                  "saves": 31,
+                  "shots": 33,
+                  "save_pct": 0.939
+                },
+                {
+                  "team": "EDM",
+                  "name": "T. Jarry",
+                  "saves": 0,
+                  "shots": 0,
+                  "save_pct": 0.0
+                }
+              ],
+              "scorers": [
+                {
+                  "team": "EDM",
+                  "name": "V. Podkolzin",
+                  "goals": 2,
+                  "assists": 1,
+                  "points": 3
+                },
+                {
+                  "team": "EDM",
+                  "name": "C. McDavid",
+                  "goals": 1,
+                  "assists": 2,
+                  "points": 3
+                },
+                {
+                  "team": "WSH",
+                  "name": "C. Hutson",
+                  "goals": 1,
+                  "assists": 1,
+                  "points": 2
+                },
+                {
+                  "team": "EDM",
+                  "name": "L. Draisaitl",
+                  "goals": 1,
+                  "assists": 1,
+                  "points": 2
+                },
+                {
+                  "team": "EDM",
+                  "name": "E. Bouchard",
+                  "goals": 0,
+                  "assists": 2,
+                  "points": 2
+                },
+                {
+                  "team": "WSH",
+                  "name": "A. Tuch",
+                  "goals": 1,
+                  "assists": 0,
+                  "points": 1
+                }
+              ]
+            }
+          },
+          {
+            "game_id": "2026020457",
+            "away_team": {
+              "abbr": "DAL",
+              "name": "Dallas Stars",
+              "score": 3
+            },
+            "home_team": {
+              "abbr": "SEA",
+              "name": "Seattle Kraken",
+              "score": 4
+            },
+            "status": "Final",
+            "periods": 3,
+            "box_score": {
+              "line_score": {
+                "away": [],
+                "home": []
+              },
+              "shots": {
+                "away": 28,
+                "home": 15
+              },
+              "goalies": [
+                {
+                  "team": "DAL",
+                  "name": "C. DeSmith",
+                  "saves": 6,
+                  "shots": 10,
+                  "save_pct": 0.6
+                },
+                {
+                  "team": "DAL",
+                  "name": "J. Oettinger",
+                  "saves": 5,
+                  "shots": 5,
+                  "save_pct": 1.0
+                },
+                {
+                  "team": "SEA",
+                  "name": "J. Daccord",
+                  "saves": 5,
+                  "shots": 5,
+                  "save_pct": 1.0
+                },
+                {
+                  "team": "SEA",
+                  "name": "N. Kokko",
+                  "saves": 20,
+                  "shots": 23,
+                  "save_pct": 0.87
+                }
+              ],
+              "scorers": [
+                {
+                  "team": "DAL",
+                  "name": "J. Robertson",
+                  "goals": 1,
+                  "assists": 1,
+                  "points": 2
+                },
+                {
+                  "team": "SEA",
+                  "name": "V. Dunn",
+                  "goals": 0,
+                  "assists": 2,
+                  "points": 2
+                },
+                {
+                  "team": "DAL",
+                  "name": "A. Hyry",
+                  "goals": 1,
+                  "assists": 0,
+                  "points": 1
+                },
+                {
+                  "team": "DAL",
+                  "name": "M. Rantanen",
+                  "goals": 1,
+                  "assists": 0,
+                  "points": 1
+                },
+                {
+                  "team": "SEA",
+                  "name": "J. Eberle",
+                  "goals": 1,
+                  "assists": 0,
+                  "points": 1
+                },
+                {
+                  "team": "SEA",
+                  "name": "M. Samoskevich",
+                  "goals": 1,
+                  "assists": 0,
+                  "points": 1
+                }
+              ]
+            }
+          },
+          {
+            "game_id": "2026020458",
+            "away_team": {
+              "abbr": "UTA",
+              "name": "Utah Mammoth",
+              "score": 1
+            },
+            "home_team": {
+              "abbr": "VGK",
+              "name": "Vegas Golden Knights",
+              "score": 6
+            },
+            "status": "Final",
+            "periods": 3,
+            "box_score": {
+              "line_score": {
+                "away": [],
+                "home": []
+              },
+              "shots": {
+                "away": 23,
+                "home": 34
+              },
+              "goalies": [
+                {
+                  "team": "UTA",
+                  "name": "S. Cossa",
+                  "saves": 28,
+                  "shots": 33,
+                  "save_pct": 0.848
+                },
+                {
+                  "team": "UTA",
+                  "name": "K. Vejmelka",
+                  "saves": 0,
+                  "shots": 0,
+                  "save_pct": 0.0
+                },
+                {
+                  "team": "VGK",
+                  "name": "A. Hill",
+                  "saves": 22,
+                  "shots": 23,
+                  "save_pct": 0.957
+                },
+                {
+                  "team": "VGK",
+                  "name": "C. Hart",
+                  "saves": 0,
+                  "shots": 0,
+                  "save_pct": 0.0
+                }
+              ],
+              "scorers": [
+                {
+                  "team": "VGK",
+                  "name": "S. Theodore",
+                  "goals": 2,
+                  "assists": 0,
+                  "points": 2
+                },
+                {
+                  "team": "VGK",
+                  "name": "B. McNabb",
+                  "goals": 1,
+                  "assists": 1,
+                  "points": 2
+                },
+                {
+                  "team": "UTA",
+                  "name": "L. Cooley",
+                  "goals": 1,
+                  "assists": 0,
+                  "points": 1
+                },
+                {
+                  "team": "VGK",
+                  "name": "J. Eichel",
+                  "goals": 1,
+                  "assists": 0,
+                  "points": 1
+                },
+                {
+                  "team": "VGK",
+                  "name": "R. Lavoie",
+                  "goals": 1,
+                  "assists": 0,
+                  "points": 1
+                },
+                {
+                  "team": "VGK",
+                  "name": "J. Lauzon",
+                  "goals": 1,
+                  "assists": 0,
+                  "points": 1
+                }
+              ]
+            }
+          },
+          {
+            "game_id": "2026020459",
+            "away_team": {
+              "abbr": "MIN",
+              "name": "Minnesota Wild",
               "score": 5
             },
             "home_team": {
-              "abbr": "UTA",
-              "name": "Utah Mammoth",
-              "score": 6
+              "abbr": "LAK",
+              "name": "Los Angeles Kings",
+              "score": 3
             },
-            "status": "Final/SO",
-            "periods": 5,
+            "status": "Final",
+            "periods": 3,
             "box_score": {
               "line_score": {
                 "away": [],
@@ -1196,80 +2087,80 @@
               },
               "shots": {
                 "away": 30,
-                "home": 38
+                "home": 23
               },
               "goalies": [
                 {
-                  "team": "WPG",
-                  "name": "N. Daws",
+                  "team": "MIN",
+                  "name": "J. Wallstedt",
+                  "saves": 20,
+                  "shots": 23,
+                  "save_pct": 0.87
+                },
+                {
+                  "team": "MIN",
+                  "name": "F. Gustavsson",
                   "saves": 0,
                   "shots": 0,
                   "save_pct": 0.0
                 },
                 {
-                  "team": "WPG",
-                  "name": "S. Skinner",
-                  "saves": 33,
-                  "shots": 38,
-                  "save_pct": 0.868
-                },
-                {
-                  "team": "UTA",
-                  "name": "S. Cossa",
+                  "team": "LAK",
+                  "name": "A. Forsberg",
                   "saves": 0,
                   "shots": 0,
                   "save_pct": 0.0
                 },
                 {
-                  "team": "UTA",
-                  "name": "K. Vejmelka",
+                  "team": "LAK",
+                  "name": "D. Kuemper",
                   "saves": 25,
-                  "shots": 30,
-                  "save_pct": 0.833
+                  "shots": 29,
+                  "save_pct": 0.862
                 }
               ],
               "scorers": [
                 {
-                  "team": "UTA",
-                  "name": "V. Trocheck",
-                  "goals": 2,
+                  "team": "MIN",
+                  "name": "R. Hartman",
+                  "goals": 1,
                   "assists": 1,
-                  "points": 3
+                  "points": 2
                 },
                 {
-                  "team": "WPG",
-                  "name": "A. Lowry",
-                  "goals": 2,
+                  "team": "MIN",
+                  "name": "B. Faber",
+                  "goals": 0,
+                  "assists": 2,
+                  "points": 2
+                },
+                {
+                  "team": "MIN",
+                  "name": "M. Boldy",
+                  "goals": 1,
                   "assists": 0,
-                  "points": 2
+                  "points": 1
                 },
                 {
-                  "team": "UTA",
-                  "name": "C. Keller",
-                  "goals": 2,
+                  "team": "MIN",
+                  "name": "M. Shabanov",
+                  "goals": 1,
                   "assists": 0,
-                  "points": 2
+                  "points": 1
                 },
                 {
-                  "team": "WPG",
-                  "name": "A. Iafallo",
+                  "team": "MIN",
+                  "name": "M. Kiersted",
                   "goals": 1,
-                  "assists": 1,
-                  "points": 2
+                  "assists": 0,
+                  "points": 1
                 },
                 {
-                  "team": "WPG",
-                  "name": "D. Samberg",
+                  "team": "LAK",
+                  "name": "A. Panarin",
                   "goals": 1,
-                  "assists": 1,
-                  "points": 2
-                },
-                {
-                  "team": "UTA",
-                  "name": "A. Lee",
-                  "goals": 1,
-                  "assists": 1,
-                  "points": 2
+                  "assists": 0,
+                  "points": 1
                 }
               ]
             }
@@ -1277,176 +2168,70 @@
         ]
       },
       "standings": {
-        "Metropolitan": [
-          {
-            "rank": 1,
-            "team": "CAR",
-            "team_name": "Carolina Hurricanes",
-            "wins": 21,
-            "losses": 3,
-            "ot_losses": 3,
-            "points": 45,
-            "games_played": 27,
-            "win_pct": 0.833,
-            "games_behind": 0.0,
-            "streak": "W5"
-          },
-          {
-            "rank": 2,
-            "team": "NJD",
-            "team_name": "New Jersey Devils",
-            "wins": 20,
-            "losses": 8,
-            "ot_losses": 0,
-            "points": 40,
-            "games_played": 28,
-            "win_pct": 0.714,
-            "games_behind": 2.5,
-            "streak": "W5"
-          },
-          {
-            "rank": 3,
-            "team": "NYI",
-            "team_name": "New York Islanders",
-            "wins": 13,
-            "losses": 9,
-            "ot_losses": 5,
-            "points": 31,
-            "games_played": 27,
-            "win_pct": 0.574,
-            "games_behind": 7.0,
-            "streak": "L1"
-          },
-          {
-            "rank": 4,
-            "team": "NYR",
-            "team_name": "New York Rangers",
-            "wins": 14,
-            "losses": 12,
-            "ot_losses": 1,
-            "points": 29,
-            "games_played": 27,
-            "win_pct": 0.537,
-            "games_behind": 8.0,
-            "streak": "L1"
-          },
-          {
-            "rank": 5,
-            "team": "WSH",
-            "team_name": "Washington Capitals",
-            "wins": 13,
-            "losses": 12,
-            "ot_losses": 0,
-            "points": 26,
-            "games_played": 25,
-            "win_pct": 0.52,
-            "games_behind": 9.5,
-            "streak": "W2"
-          },
-          {
-            "rank": 6,
-            "team": "PHI",
-            "team_name": "Philadelphia Flyers",
-            "wins": 10,
-            "losses": 14,
-            "ot_losses": 6,
-            "points": 26,
-            "games_played": 30,
-            "win_pct": 0.433,
-            "games_behind": 9.5,
-            "streak": "L2"
-          },
-          {
-            "rank": 7,
-            "team": "PIT",
-            "team_name": "Pittsburgh Penguins",
-            "wins": 10,
-            "losses": 16,
-            "ot_losses": 2,
-            "points": 22,
-            "games_played": 28,
-            "win_pct": 0.393,
-            "games_behind": 11.5,
-            "streak": "W1"
-          },
-          {
-            "rank": 8,
-            "team": "CBJ",
-            "team_name": "Columbus Blue Jackets",
-            "wins": 10,
-            "losses": 14,
-            "ot_losses": 1,
-            "points": 21,
-            "games_played": 25,
-            "win_pct": 0.42,
-            "games_behind": 12.0,
-            "streak": "W1"
-          }
-        ],
         "Central": [
           {
             "rank": 1,
             "team": "MIN",
             "team_name": "Minnesota Wild",
-            "wins": 19,
+            "wins": 20,
             "losses": 5,
             "ot_losses": 6,
-            "points": 44,
-            "games_played": 30,
-            "win_pct": 0.733,
+            "points": 46,
+            "games_played": 31,
+            "win_pct": 0.742,
             "games_behind": 0.0,
-            "streak": "W1"
+            "streak": "W2"
           },
           {
             "rank": 2,
             "team": "COL",
             "team_name": "Colorado Avalanche",
-            "wins": 17,
+            "wins": 18,
             "losses": 7,
             "ot_losses": 3,
-            "points": 37,
-            "games_played": 27,
-            "win_pct": 0.685,
+            "points": 39,
+            "games_played": 28,
+            "win_pct": 0.696,
             "games_behind": 3.5,
-            "streak": "W5"
+            "streak": "W6"
           },
           {
             "rank": 3,
-            "team": "DAL",
-            "team_name": "Dallas Stars",
-            "wins": 17,
-            "losses": 8,
-            "ot_losses": 2,
+            "team": "NSH",
+            "team_name": "Nashville Predators",
+            "wins": 15,
+            "losses": 7,
+            "ot_losses": 6,
             "points": 36,
-            "games_played": 27,
-            "win_pct": 0.667,
-            "games_behind": 4.0,
-            "streak": "W2"
+            "games_played": 28,
+            "win_pct": 0.643,
+            "games_behind": 5.0,
+            "streak": "W1"
           },
           {
             "rank": 4,
-            "team": "UTA",
-            "team_name": "Utah Mammoth",
-            "wins": 16,
-            "losses": 11,
-            "ot_losses": 3,
-            "points": 35,
-            "games_played": 30,
-            "win_pct": 0.583,
-            "games_behind": 4.5,
-            "streak": "W2"
+            "team": "DAL",
+            "team_name": "Dallas Stars",
+            "wins": 17,
+            "losses": 9,
+            "ot_losses": 2,
+            "points": 36,
+            "games_played": 28,
+            "win_pct": 0.643,
+            "games_behind": 5.0,
+            "streak": "L1"
           },
           {
             "rank": 5,
-            "team": "NSH",
-            "team_name": "Nashville Predators",
-            "wins": 14,
-            "losses": 7,
-            "ot_losses": 6,
-            "points": 34,
-            "games_played": 27,
-            "win_pct": 0.63,
-            "games_behind": 5.0,
+            "team": "UTA",
+            "team_name": "Utah Mammoth",
+            "wins": 16,
+            "losses": 12,
+            "ot_losses": 3,
+            "points": 35,
+            "games_played": 31,
+            "win_pct": 0.565,
+            "games_behind": 5.5,
             "streak": "L1"
           },
           {
@@ -1459,7 +2244,7 @@
             "points": 33,
             "games_played": 30,
             "win_pct": 0.55,
-            "games_behind": 5.5,
+            "games_behind": 6.5,
             "streak": "OT1"
           },
           {
@@ -1472,7 +2257,7 @@
             "points": 31,
             "games_played": 28,
             "win_pct": 0.554,
-            "games_behind": 6.5,
+            "games_behind": 7.5,
             "streak": "L2"
           },
           {
@@ -1480,13 +2265,119 @@
             "team": "CHI",
             "team_name": "Chicago Blackhawks",
             "wins": 12,
-            "losses": 14,
+            "losses": 15,
             "ot_losses": 2,
             "points": 26,
+            "games_played": 29,
+            "win_pct": 0.448,
+            "games_behind": 10.0,
+            "streak": "L1"
+          }
+        ],
+        "Metropolitan": [
+          {
+            "rank": 1,
+            "team": "CAR",
+            "team_name": "Carolina Hurricanes",
+            "wins": 21,
+            "losses": 4,
+            "ot_losses": 3,
+            "points": 45,
             "games_played": 28,
-            "win_pct": 0.464,
-            "games_behind": 9.0,
+            "win_pct": 0.804,
+            "games_behind": 0.0,
+            "streak": "L1"
+          },
+          {
+            "rank": 2,
+            "team": "NJD",
+            "team_name": "New Jersey Devils",
+            "wins": 21,
+            "losses": 8,
+            "ot_losses": 0,
+            "points": 42,
+            "games_played": 29,
+            "win_pct": 0.724,
+            "games_behind": 1.5,
             "streak": "W6"
+          },
+          {
+            "rank": 3,
+            "team": "NYI",
+            "team_name": "New York Islanders",
+            "wins": 14,
+            "losses": 9,
+            "ot_losses": 5,
+            "points": 33,
+            "games_played": 28,
+            "win_pct": 0.589,
+            "games_behind": 6.0,
+            "streak": "W1"
+          },
+          {
+            "rank": 4,
+            "team": "NYR",
+            "team_name": "New York Rangers",
+            "wins": 15,
+            "losses": 12,
+            "ot_losses": 1,
+            "points": 31,
+            "games_played": 28,
+            "win_pct": 0.554,
+            "games_behind": 7.0,
+            "streak": "W1"
+          },
+          {
+            "rank": 5,
+            "team": "WSH",
+            "team_name": "Washington Capitals",
+            "wins": 13,
+            "losses": 13,
+            "ot_losses": 0,
+            "points": 26,
+            "games_played": 26,
+            "win_pct": 0.5,
+            "games_behind": 9.5,
+            "streak": "L1"
+          },
+          {
+            "rank": 6,
+            "team": "PHI",
+            "team_name": "Philadelphia Flyers",
+            "wins": 10,
+            "losses": 15,
+            "ot_losses": 6,
+            "points": 26,
+            "games_played": 31,
+            "win_pct": 0.419,
+            "games_behind": 9.5,
+            "streak": "L3"
+          },
+          {
+            "rank": 7,
+            "team": "CBJ",
+            "team_name": "Columbus Blue Jackets",
+            "wins": 11,
+            "losses": 14,
+            "ot_losses": 1,
+            "points": 23,
+            "games_played": 26,
+            "win_pct": 0.442,
+            "games_behind": 11.0,
+            "streak": "W2"
+          },
+          {
+            "rank": 8,
+            "team": "PIT",
+            "team_name": "Pittsburgh Penguins",
+            "wins": 10,
+            "losses": 16,
+            "ot_losses": 2,
+            "points": 22,
+            "games_played": 28,
+            "win_pct": 0.393,
+            "games_behind": 11.5,
+            "streak": "W1"
           }
         ],
         "Pacific": [
@@ -1494,40 +2385,40 @@
             "rank": 1,
             "team": "EDM",
             "team_name": "Edmonton Oilers",
-            "wins": 19,
+            "wins": 20,
             "losses": 7,
             "ot_losses": 4,
-            "points": 42,
-            "games_played": 30,
-            "win_pct": 0.7,
+            "points": 44,
+            "games_played": 31,
+            "win_pct": 0.71,
             "games_behind": 0.0,
-            "streak": "W2"
+            "streak": "W3"
           },
           {
             "rank": 2,
             "team": "VGK",
             "team_name": "Vegas Golden Knights",
-            "wins": 16,
+            "wins": 17,
             "losses": 7,
             "ot_losses": 6,
-            "points": 38,
-            "games_played": 29,
-            "win_pct": 0.655,
+            "points": 40,
+            "games_played": 30,
+            "win_pct": 0.667,
             "games_behind": 2.0,
-            "streak": "OT1"
+            "streak": "W1"
           },
           {
             "rank": 3,
             "team": "SEA",
             "team_name": "Seattle Kraken",
-            "wins": 12,
+            "wins": 13,
             "losses": 11,
             "ot_losses": 2,
-            "points": 26,
-            "games_played": 25,
-            "win_pct": 0.52,
+            "points": 28,
+            "games_played": 26,
+            "win_pct": 0.538,
             "games_behind": 8.0,
-            "streak": "L1"
+            "streak": "W1"
           },
           {
             "rank": 4,
@@ -1539,7 +2430,7 @@
             "points": 26,
             "games_played": 29,
             "win_pct": 0.448,
-            "games_behind": 8.0,
+            "games_behind": 9.0,
             "streak": "OT1"
           },
           {
@@ -1547,39 +2438,39 @@
             "team": "CGY",
             "team_name": "Calgary Flames",
             "wins": 12,
-            "losses": 15,
+            "losses": 16,
             "ot_losses": 2,
             "points": 26,
-            "games_played": 29,
-            "win_pct": 0.448,
-            "games_behind": 8.0,
-            "streak": "W1"
+            "games_played": 30,
+            "win_pct": 0.433,
+            "games_behind": 9.0,
+            "streak": "L1"
           },
           {
             "rank": 6,
             "team": "SJS",
             "team_name": "San Jose Sharks",
             "wins": 12,
-            "losses": 16,
+            "losses": 17,
             "ot_losses": 2,
             "points": 26,
-            "games_played": 30,
-            "win_pct": 0.433,
-            "games_behind": 8.0,
-            "streak": "L2"
+            "games_played": 31,
+            "win_pct": 0.419,
+            "games_behind": 9.0,
+            "streak": "L3"
           },
           {
             "rank": 7,
             "team": "LAK",
             "team_name": "Los Angeles Kings",
             "wins": 11,
-            "losses": 12,
+            "losses": 13,
             "ot_losses": 2,
             "points": 24,
-            "games_played": 25,
-            "win_pct": 0.48,
-            "games_behind": 9.0,
-            "streak": "W4"
+            "games_played": 26,
+            "win_pct": 0.462,
+            "games_behind": 10.0,
+            "streak": "L1"
           },
           {
             "rank": 8,
@@ -1591,7 +2482,7 @@
             "points": 14,
             "games_played": 30,
             "win_pct": 0.233,
-            "games_behind": 14.0,
+            "games_behind": 15.0,
             "streak": "L1"
           }
         ],
@@ -1601,16 +2492,29 @@
             "team": "OTT",
             "team_name": "Ottawa Senators",
             "wins": 18,
-            "losses": 8,
+            "losses": 9,
             "ot_losses": 3,
             "points": 39,
-            "games_played": 29,
-            "win_pct": 0.672,
+            "games_played": 30,
+            "win_pct": 0.65,
             "games_behind": 0.0,
-            "streak": "W1"
+            "streak": "L1"
           },
           {
             "rank": 2,
+            "team": "FLA",
+            "team_name": "Florida Panthers",
+            "wins": 17,
+            "losses": 9,
+            "ot_losses": 3,
+            "points": 37,
+            "games_played": 29,
+            "win_pct": 0.638,
+            "games_behind": 1.0,
+            "streak": "W2"
+          },
+          {
+            "rank": 3,
             "team": "TBL",
             "team_name": "Tampa Bay Lightning",
             "wins": 17,
@@ -1621,19 +2525,6 @@
             "win_pct": 0.667,
             "games_behind": 1.5,
             "streak": "W2"
-          },
-          {
-            "rank": 3,
-            "team": "FLA",
-            "team_name": "Florida Panthers",
-            "wins": 16,
-            "losses": 9,
-            "ot_losses": 3,
-            "points": 35,
-            "games_played": 28,
-            "win_pct": 0.625,
-            "games_behind": 2.0,
-            "streak": "W1"
           },
           {
             "rank": 4,
@@ -1665,40 +2556,40 @@
             "rank": 6,
             "team": "BUF",
             "team_name": "Buffalo Sabres",
-            "wins": 11,
+            "wins": 12,
             "losses": 11,
             "ot_losses": 5,
-            "points": 27,
-            "games_played": 27,
-            "win_pct": 0.5,
-            "games_behind": 6.0,
-            "streak": "OT1"
+            "points": 29,
+            "games_played": 28,
+            "win_pct": 0.518,
+            "games_behind": 5.0,
+            "streak": "W1"
           },
           {
             "rank": 7,
             "team": "TOR",
             "team_name": "Toronto Maple Leafs",
             "wins": 11,
-            "losses": 14,
+            "losses": 15,
             "ot_losses": 4,
             "points": 26,
-            "games_played": 29,
-            "win_pct": 0.448,
+            "games_played": 30,
+            "win_pct": 0.433,
             "games_behind": 6.5,
-            "streak": "W1"
+            "streak": "L1"
           },
           {
             "rank": 8,
             "team": "DET",
             "team_name": "Detroit Red Wings",
             "wins": 10,
-            "losses": 14,
+            "losses": 15,
             "ot_losses": 3,
             "points": 23,
-            "games_played": 27,
-            "win_pct": 0.426,
+            "games_played": 28,
+            "win_pct": 0.411,
             "games_behind": 8.0,
-            "streak": "L2"
+            "streak": "L3"
           }
         ]
       },
@@ -1710,144 +2601,6 @@
       },
       "schedule": [
         {
-          "date": "2026-12-03",
-          "day_label": "Thu",
-          "games": [
-            {
-              "time": "19:00",
-              "time_label": "07:00 PM ET",
-              "away": "FLA",
-              "away_name": "Florida Panthers",
-              "away_record": "16-9-3",
-              "home": "TOR",
-              "home_name": "Toronto Maple Leafs",
-              "home_record": "11-14-4",
-              "broadcast": "TVAS"
-            },
-            {
-              "time": "19:00",
-              "time_label": "07:00 PM ET",
-              "away": "NJD",
-              "away_name": "New Jersey Devils",
-              "away_record": "20-8-0",
-              "home": "OTT",
-              "home_name": "Ottawa Senators",
-              "home_record": "18-8-3",
-              "broadcast": "TSN5"
-            },
-            {
-              "time": "19:00",
-              "time_label": "07:00 PM ET",
-              "away": "COL",
-              "away_name": "Colorado Avalanche",
-              "away_record": "17-7-3",
-              "home": "DET",
-              "home_name": "Detroit Red Wings",
-              "home_record": "10-14-3",
-              "broadcast": "DSN"
-            },
-            {
-              "time": "19:00",
-              "time_label": "07:00 PM ET",
-              "away": "SJS",
-              "away_name": "San Jose Sharks",
-              "away_record": "12-16-2",
-              "home": "NYR",
-              "home_name": "New York Rangers",
-              "home_record": "14-12-1",
-              "broadcast": "NBCSCA"
-            },
-            {
-              "time": "19:00",
-              "time_label": "07:00 PM ET",
-              "away": "CBJ",
-              "away_name": "Columbus Blue Jackets",
-              "away_record": "10-14-1",
-              "home": "CAR",
-              "home_name": "Carolina Hurricanes",
-              "home_record": "21-3-3",
-              "broadcast": "HHN"
-            },
-            {
-              "time": "19:30",
-              "time_label": "07:30 PM ET",
-              "away": "NYI",
-              "away_name": "New York Islanders",
-              "away_record": "13-9-5",
-              "home": "PHI",
-              "home_name": "Philadelphia Flyers",
-              "home_record": "10-14-6",
-              "broadcast": "ESPN+"
-            },
-            {
-              "time": "20:00",
-              "time_label": "08:00 PM ET",
-              "away": "CHI",
-              "away_name": "Chicago Blackhawks",
-              "away_record": "12-14-2",
-              "home": "NSH",
-              "home_name": "Nashville Predators",
-              "home_record": "14-7-6",
-              "broadcast": "CHSN"
-            },
-            {
-              "time": "20:00",
-              "time_label": "08:00 PM ET",
-              "away": "BUF",
-              "away_name": "Buffalo Sabres",
-              "away_record": "11-11-5",
-              "home": "CGY",
-              "home_name": "Calgary Flames",
-              "home_record": "12-15-2",
-              "broadcast": "SN1"
-            },
-            {
-              "time": "20:00",
-              "time_label": "08:00 PM ET",
-              "away": "WSH",
-              "away_name": "Washington Capitals",
-              "away_record": "13-12-0",
-              "home": "EDM",
-              "home_name": "Edmonton Oilers",
-              "home_record": "19-7-4",
-              "broadcast": "SN"
-            },
-            {
-              "time": "22:00",
-              "time_label": "10:00 PM ET",
-              "away": "DAL",
-              "away_name": "Dallas Stars",
-              "away_record": "17-8-2",
-              "home": "SEA",
-              "home_name": "Seattle Kraken",
-              "home_record": "12-11-2",
-              "broadcast": "ESPN+"
-            },
-            {
-              "time": "22:00",
-              "time_label": "10:00 PM ET",
-              "away": "UTA",
-              "away_name": "Utah Mammoth",
-              "away_record": "16-11-3",
-              "home": "VGK",
-              "home_name": "Vegas Golden Knights",
-              "home_record": "16-7-6",
-              "broadcast": "SN360"
-            },
-            {
-              "time": "22:00",
-              "time_label": "10:00 PM ET",
-              "away": "MIN",
-              "away_name": "Minnesota Wild",
-              "away_record": "19-5-6",
-              "home": "LAK",
-              "home_name": "Los Angeles Kings",
-              "home_record": "11-12-2",
-              "broadcast": "ABTV "
-            }
-          ]
-        },
-        {
           "date": "2026-12-04",
           "day_label": "Fri",
           "games": [
@@ -1856,18 +2609,18 @@
               "time_label": "07:00 PM ET",
               "away": "SJS",
               "away_name": "San Jose Sharks",
-              "away_record": "12-16-2",
+              "away_record": "12-17-2",
               "home": "NYI",
               "home_name": "New York Islanders",
-              "home_record": "13-9-5",
-              "broadcast": "TVAS"
+              "home_record": "14-9-5",
+              "broadcast": "SN+"
             },
             {
               "time": "20:00",
               "time_label": "08:00 PM ET",
               "away": "CHI",
               "away_name": "Chicago Blackhawks",
-              "away_record": "12-14-2",
+              "away_record": "12-15-2",
               "home": "STL",
               "home_name": "St. Louis Blues",
               "home_record": "14-11-3",
@@ -1878,7 +2631,7 @@
               "time_label": "09:00 PM ET",
               "away": "BUF",
               "away_name": "Buffalo Sabres",
-              "away_record": "11-11-5",
+              "away_record": "12-11-5",
               "home": "VAN",
               "home_name": "Vancouver Canucks",
               "home_record": "6-22-2",
@@ -1889,7 +2642,7 @@
               "time_label": "10:00 PM ET",
               "away": "SEA",
               "away_name": "Seattle Kraken",
-              "away_record": "12-11-2",
+              "away_record": "13-11-2",
               "home": "ANA",
               "home_name": "Anaheim Ducks",
               "home_record": "12-15-2",
@@ -1906,7 +2659,7 @@
               "time_label": "01:00 PM ET",
               "away": "DET",
               "away_name": "Detroit Red Wings",
-              "away_record": "10-14-3",
+              "away_record": "10-15-3",
               "home": "BOS",
               "home_name": "Boston Bruins",
               "home_record": "16-10-1",
@@ -1917,7 +2670,7 @@
               "time_label": "01:00 PM ET",
               "away": "FLA",
               "away_name": "Florida Panthers",
-              "away_record": "16-9-3",
+              "away_record": "17-9-3",
               "home": "MTL",
               "home_name": "Montréal Canadiens",
               "home_record": "14-10-5",
@@ -1928,10 +2681,10 @@
               "time_label": "02:00 PM ET",
               "away": "CBJ",
               "away_name": "Columbus Blue Jackets",
-              "away_record": "10-14-1",
+              "away_record": "11-14-1",
               "home": "NSH",
               "home_name": "Nashville Predators",
-              "home_record": "14-7-6",
+              "home_record": "15-7-6",
               "broadcast": "CBJHN"
             },
             {
@@ -1939,7 +2692,7 @@
               "time_label": "03:00 PM ET",
               "away": "NJD",
               "away_name": "New Jersey Devils",
-              "away_record": "20-8-0",
+              "away_record": "21-8-0",
               "home": "PIT",
               "home_name": "Pittsburgh Penguins",
               "home_record": "10-16-2",
@@ -1950,10 +2703,10 @@
               "time_label": "03:30 PM ET",
               "away": "WSH",
               "away_name": "Washington Capitals",
-              "away_record": "13-12-0",
+              "away_record": "13-13-0",
               "home": "CGY",
               "home_name": "Calgary Flames",
-              "home_record": "12-15-2",
+              "home_record": "12-16-2",
               "broadcast": "SN"
             },
             {
@@ -1964,7 +2717,7 @@
               "away_record": "17-8-2",
               "home": "OTT",
               "home_name": "Ottawa Senators",
-              "home_record": "18-8-3",
+              "home_record": "18-9-3",
               "broadcast": "SN1"
             },
             {
@@ -1972,10 +2725,10 @@
               "time_label": "07:00 PM ET",
               "away": "COL",
               "away_name": "Colorado Avalanche",
-              "away_record": "17-7-3",
+              "away_record": "18-7-3",
               "home": "NYR",
               "home_name": "New York Rangers",
-              "home_record": "14-12-1",
+              "home_record": "15-12-1",
               "broadcast": "ALT"
             },
             {
@@ -1983,10 +2736,10 @@
               "time_label": "07:00 PM ET",
               "away": "TOR",
               "away_name": "Toronto Maple Leafs",
-              "away_record": "11-14-4",
+              "away_record": "11-15-4",
               "home": "CAR",
               "home_name": "Carolina Hurricanes",
-              "home_record": "21-3-3",
+              "home_record": "21-4-3",
               "broadcast": "SN"
             },
             {
@@ -1997,7 +2750,7 @@
               "away_record": "14-11-5",
               "home": "VGK",
               "home_name": "Vegas Golden Knights",
-              "home_record": "16-7-6",
+              "home_record": "17-7-6",
               "broadcast": "SNW"
             },
             {
@@ -2005,10 +2758,10 @@
               "time_label": "08:00 PM ET",
               "away": "PHI",
               "away_name": "Philadelphia Flyers",
-              "away_record": "10-14-6",
+              "away_record": "10-15-6",
               "home": "MIN",
               "home_name": "Minnesota Wild",
-              "home_record": "19-5-6",
+              "home_record": "20-5-6",
               "broadcast": "Wild+"
             },
             {
@@ -2016,10 +2769,10 @@
               "time_label": "10:00 PM ET",
               "away": "UTA",
               "away_name": "Utah Mammoth",
-              "away_record": "16-11-3",
+              "away_record": "16-12-3",
               "home": "LAK",
               "home_name": "Los Angeles Kings",
-              "home_record": "11-12-2",
+              "home_record": "11-13-2",
               "broadcast": "ABTV "
             },
             {
@@ -2027,11 +2780,83 @@
               "time_label": "10:00 PM ET",
               "away": "DAL",
               "away_name": "Dallas Stars",
-              "away_record": "17-8-2",
+              "away_record": "17-9-2",
               "home": "VAN",
               "home_name": "Vancouver Canucks",
               "home_record": "6-22-2",
               "broadcast": "SN"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-06",
+          "day_label": "Sun",
+          "games": [
+            {
+              "time": "15:00",
+              "time_label": "03:00 PM ET",
+              "away": "SJS",
+              "away_name": "San Jose Sharks",
+              "away_record": "12-17-2",
+              "home": "PIT",
+              "home_name": "Pittsburgh Penguins",
+              "home_record": "10-16-2",
+              "broadcast": "NHLN"
+            },
+            {
+              "time": "17:00",
+              "time_label": "05:00 PM ET",
+              "away": "NSH",
+              "away_name": "Nashville Predators",
+              "away_record": "15-7-6",
+              "home": "STL",
+              "home_name": "St. Louis Blues",
+              "home_record": "14-11-3",
+              "broadcast": "SN+"
+            },
+            {
+              "time": "19:00",
+              "time_label": "07:00 PM ET",
+              "away": "OTT",
+              "away_name": "Ottawa Senators",
+              "away_record": "18-9-3",
+              "home": "MTL",
+              "home_name": "Montréal Canadiens",
+              "home_record": "14-10-5",
+              "broadcast": "TSN2"
+            },
+            {
+              "time": "19:00",
+              "time_label": "07:00 PM ET",
+              "away": "EDM",
+              "away_name": "Edmonton Oilers",
+              "away_record": "20-7-4",
+              "home": "CHI",
+              "home_name": "Chicago Blackhawks",
+              "home_record": "12-15-2",
+              "broadcast": "SN"
+            },
+            {
+              "time": "20:00",
+              "time_label": "08:00 PM ET",
+              "away": "WPG",
+              "away_name": "Winnipeg Jets",
+              "away_record": "14-11-5",
+              "home": "ANA",
+              "home_name": "Anaheim Ducks",
+              "home_record": "12-15-2",
+              "broadcast": "TSN3"
+            },
+            {
+              "time": "20:00",
+              "time_label": "08:00 PM ET",
+              "away": "BUF",
+              "away_name": "Buffalo Sabres",
+              "away_record": "12-11-5",
+              "home": "SEA",
+              "home_name": "Seattle Kraken",
+              "home_record": "13-11-2",
+              "broadcast": "NHLN"
             }
           ]
         }
@@ -2039,811 +2864,217 @@
     },
     "nba": {
       "yesterday": {
-        "date": "2026-12-02",
+        "date": "2026-12-03",
         "games": [
           {
-            "game_id": "401910076",
+            "game_id": "401910086",
             "away_team": {
-              "abbr": "MEM",
-              "name": "Memphis Grizzlies",
-              "score": 89
+              "abbr": "WSH",
+              "name": "Washington Wizards",
+              "score": 121
             },
             "home_team": {
-              "abbr": "DET",
-              "name": "Detroit Pistons",
-              "score": 97
+              "abbr": "MIA",
+              "name": "Miami Heat",
+              "score": 125
             },
             "status": "Final",
             "periods": 4,
             "box_score": {
               "line_score": {
                 "away": [
-                  23,
-                  21,
-                  21,
-                  24
+                  25,
+                  37,
+                  26,
+                  33
                 ],
                 "home": [
+                  28,
                   23,
-                  15,
-                  29,
-                  30
+                  32,
+                  42
                 ]
               },
               "scorers": [
                 {
-                  "team": "DET",
-                  "name": "Daniss Jenkins",
-                  "points": 24,
-                  "rebounds": 3,
-                  "assists": 4,
-                  "fgm": 6,
-                  "fga": 18,
-                  "fg3m": 2,
-                  "fg3a": 8
-                },
-                {
-                  "team": "MEM",
-                  "name": "Ty Jerome",
-                  "points": 17,
-                  "rebounds": 4,
-                  "assists": 4,
-                  "fgm": 7,
-                  "fga": 14,
+                  "team": "MIA",
+                  "name": "Giannis Antetokounmpo",
+                  "points": 29,
+                  "rebounds": 13,
+                  "assists": 3,
+                  "fgm": 13,
+                  "fga": 20,
                   "fg3m": 1,
-                  "fg3a": 4
+                  "fg3a": 1
                 },
                 {
-                  "team": "DET",
-                  "name": "Isaiah Joe",
-                  "points": 15,
-                  "rebounds": 0,
-                  "assists": 1,
-                  "fgm": 4,
-                  "fga": 11,
-                  "fg3m": 4,
+                  "team": "WSH",
+                  "name": "Kyshawn George",
+                  "points": 28,
+                  "rebounds": 6,
+                  "assists": 7,
+                  "fgm": 11,
+                  "fga": 20,
+                  "fg3m": 5,
                   "fg3a": 10
                 },
                 {
-                  "team": "MEM",
-                  "name": "Cedric Coward",
-                  "points": 12,
-                  "rebounds": 10,
+                  "team": "WSH",
+                  "name": "AJ Dybantsa",
+                  "points": 25,
+                  "rebounds": 14,
                   "assists": 3,
-                  "fgm": 4,
-                  "fga": 12,
-                  "fg3m": 2,
-                  "fg3a": 8
+                  "fgm": 12,
+                  "fga": 20,
+                  "fg3m": 1,
+                  "fg3a": 3
                 },
                 {
-                  "team": "MEM",
-                  "name": "Taylor Hendricks",
-                  "points": 12,
-                  "rebounds": 4,
-                  "assists": 0,
-                  "fgm": 4,
-                  "fga": 8,
+                  "team": "MIA",
+                  "name": "Bam Adebayo",
+                  "points": 23,
+                  "rebounds": 13,
+                  "assists": 9,
+                  "fgm": 8,
+                  "fga": 17,
                   "fg3m": 2,
                   "fg3a": 5
                 },
                 {
-                  "team": "DET",
-                  "name": "Duncan Robinson",
-                  "points": 12,
+                  "team": "WSH",
+                  "name": "Tre Johnson",
+                  "points": 22,
                   "rebounds": 1,
                   "assists": 1,
-                  "fgm": 3,
-                  "fga": 9,
-                  "fg3m": 1,
-                  "fg3a": 7
+                  "fgm": 8,
+                  "fga": 16,
+                  "fg3m": 6,
+                  "fg3a": 13
+                },
+                {
+                  "team": "WSH",
+                  "name": "Anthony Davis",
+                  "points": 19,
+                  "rebounds": 14,
+                  "assists": 4,
+                  "fgm": 8,
+                  "fga": 18,
+                  "fg3m": 0,
+                  "fg3a": 1
                 }
               ]
             }
           },
           {
-            "game_id": "401910077",
+            "game_id": "401910087",
             "away_team": {
-              "abbr": "DEN",
-              "name": "Denver Nuggets",
-              "score": 103
+              "abbr": "CLE",
+              "name": "Cleveland Cavaliers",
+              "score": 116
             },
             "home_team": {
-              "abbr": "PHI",
-              "name": "Philadelphia 76ers",
-              "score": 119
+              "abbr": "CHI",
+              "name": "Chicago Bulls",
+              "score": 104
             },
             "status": "Final",
             "periods": 4,
             "box_score": {
               "line_score": {
                 "away": [
+                  26,
+                  32,
                   27,
-                  21,
-                  27,
-                  28
+                  31
                 ],
                 "home": [
-                  36,
-                  34,
+                  23,
                   31,
-                  18
+                  24,
+                  26
                 ]
               },
               "scorers": [
                 {
-                  "team": "DEN",
-                  "name": "Jamal Murray",
-                  "points": 39,
-                  "rebounds": 3,
-                  "assists": 3,
-                  "fgm": 14,
-                  "fga": 23,
-                  "fg3m": 7,
-                  "fg3a": 9
-                },
-                {
-                  "team": "PHI",
-                  "name": "Tyrese Maxey",
-                  "points": 26,
-                  "rebounds": 11,
-                  "assists": 7,
+                  "team": "CLE",
+                  "name": "Jarrett Allen",
+                  "points": 22,
+                  "rebounds": 12,
+                  "assists": 1,
                   "fgm": 7,
-                  "fga": 18,
-                  "fg3m": 1,
-                  "fg3a": 6
-                },
-                {
-                  "team": "PHI",
-                  "name": "VJ Edgecombe",
-                  "points": 26,
-                  "rebounds": 3,
-                  "assists": 4,
-                  "fgm": 10,
-                  "fga": 19,
-                  "fg3m": 5,
-                  "fg3a": 8
-                },
-                {
-                  "team": "DEN",
-                  "name": "Nikola Jokic",
-                  "points": 18,
-                  "rebounds": 13,
-                  "assists": 11,
-                  "fgm": 6,
-                  "fga": 11,
-                  "fg3m": 1,
-                  "fg3a": 1
-                },
-                {
-                  "team": "PHI",
-                  "name": "Adem Bona",
-                  "points": 14,
-                  "rebounds": 15,
-                  "assists": 3,
-                  "fgm": 7,
-                  "fga": 11,
+                  "fga": 9,
                   "fg3m": 0,
                   "fg3a": 0
                 },
                 {
-                  "team": "PHI",
-                  "name": "Justin Edwards",
-                  "points": 14,
-                  "rebounds": 4,
-                  "assists": 0,
-                  "fgm": 5,
-                  "fga": 14,
-                  "fg3m": 3,
-                  "fg3a": 9
-                }
-              ]
-            }
-          },
-          {
-            "game_id": "401910078",
-            "away_team": {
-              "abbr": "CHA",
-              "name": "Charlotte Hornets",
-              "score": 99
-            },
-            "home_team": {
-              "abbr": "BOS",
-              "name": "Boston Celtics",
-              "score": 105
-            },
-            "status": "Final",
-            "periods": 4,
-            "box_score": {
-              "line_score": {
-                "away": [
-                  25,
-                  21,
-                  26,
-                  27
-                ],
-                "home": [
-                  23,
-                  28,
-                  27,
-                  27
-                ]
-              },
-              "scorers": [
-                {
-                  "team": "CHA",
-                  "name": "Coby White",
-                  "points": 25,
-                  "rebounds": 3,
-                  "assists": 4,
-                  "fgm": 8,
-                  "fga": 18,
-                  "fg3m": 4,
-                  "fg3a": 10
-                },
-                {
-                  "team": "BOS",
-                  "name": "Paul George",
-                  "points": 21,
-                  "rebounds": 1,
-                  "assists": 5,
-                  "fgm": 8,
-                  "fga": 18,
-                  "fg3m": 3,
-                  "fg3a": 8
-                },
-                {
-                  "team": "BOS",
-                  "name": "Derrick White",
-                  "points": 18,
-                  "rebounds": 2,
-                  "assists": 4,
-                  "fgm": 6,
-                  "fga": 14,
-                  "fg3m": 4,
-                  "fg3a": 8
-                },
-                {
-                  "team": "BOS",
-                  "name": "Jayson Tatum",
-                  "points": 17,
-                  "rebounds": 11,
-                  "assists": 7,
-                  "fgm": 5,
-                  "fga": 18,
-                  "fg3m": 0,
-                  "fg3a": 6
-                },
-                {
-                  "team": "BOS",
-                  "name": "Payton Pritchard",
-                  "points": 16,
-                  "rebounds": 3,
-                  "assists": 5,
-                  "fgm": 6,
-                  "fga": 9,
-                  "fg3m": 2,
-                  "fg3a": 3
-                },
-                {
-                  "team": "CHA",
-                  "name": "Grant Williams",
-                  "points": 13,
-                  "rebounds": 4,
-                  "assists": 1,
-                  "fgm": 5,
-                  "fga": 12,
-                  "fg3m": 3,
-                  "fg3a": 10
-                }
-              ]
-            }
-          },
-          {
-            "game_id": "401910079",
-            "away_team": {
-              "abbr": "ORL",
-              "name": "Orlando Magic",
-              "score": 104
-            },
-            "home_team": {
-              "abbr": "DAL",
-              "name": "Dallas Mavericks",
-              "score": 96
-            },
-            "status": "Final",
-            "periods": 4,
-            "box_score": {
-              "line_score": {
-                "away": [
-                  23,
-                  26,
-                  28,
-                  27
-                ],
-                "home": [
-                  31,
-                  25,
-                  20,
-                  20
-                ]
-              },
-              "scorers": [
-                {
-                  "team": "DAL",
-                  "name": "Cooper Flagg",
-                  "points": 28,
-                  "rebounds": 8,
-                  "assists": 10,
-                  "fgm": 10,
-                  "fga": 24,
-                  "fg3m": 1,
-                  "fg3a": 4
-                },
-                {
-                  "team": "ORL",
-                  "name": "Franz Wagner",
-                  "points": 26,
-                  "rebounds": 12,
-                  "assists": 6,
-                  "fgm": 8,
-                  "fga": 21,
-                  "fg3m": 1,
-                  "fg3a": 3
-                },
-                {
-                  "team": "ORL",
-                  "name": "Tristan da Silva",
-                  "points": 23,
-                  "rebounds": 8,
-                  "assists": 1,
-                  "fgm": 8,
-                  "fga": 9,
-                  "fg3m": 7,
-                  "fg3a": 7
-                },
-                {
-                  "team": "ORL",
-                  "name": "Desmond Bane",
-                  "points": 22,
-                  "rebounds": 2,
-                  "assists": 2,
-                  "fgm": 7,
-                  "fga": 18,
-                  "fg3m": 7,
-                  "fg3a": 15
-                },
-                {
-                  "team": "DAL",
-                  "name": "P.J. Washington",
-                  "points": 19,
-                  "rebounds": 8,
-                  "assists": 0,
-                  "fgm": 6,
-                  "fga": 15,
-                  "fg3m": 4,
-                  "fg3a": 10
-                },
-                {
-                  "team": "DAL",
-                  "name": "Kyrie Irving",
-                  "points": 15,
-                  "rebounds": 5,
-                  "assists": 6,
-                  "fgm": 5,
-                  "fga": 13,
-                  "fg3m": 0,
-                  "fg3a": 4
-                }
-              ]
-            }
-          },
-          {
-            "game_id": "401910080",
-            "away_team": {
-              "abbr": "NY",
-              "name": "New York Knicks",
-              "score": 103
-            },
-            "home_team": {
-              "abbr": "MIL",
-              "name": "Milwaukee Bucks",
-              "score": 114
-            },
-            "status": "Final",
-            "periods": 4,
-            "box_score": {
-              "line_score": {
-                "away": [
-                  36,
-                  17,
-                  30,
-                  20
-                ],
-                "home": [
-                  27,
-                  29,
-                  32,
-                  26
-                ]
-              },
-              "scorers": [
-                {
-                  "team": "MIL",
-                  "name": "Kyle Kuzma",
-                  "points": 23,
-                  "rebounds": 8,
-                  "assists": 4,
-                  "fgm": 9,
-                  "fga": 15,
-                  "fg3m": 3,
-                  "fg3a": 8
-                },
-                {
-                  "team": "NY",
-                  "name": "OG Anunoby",
-                  "points": 20,
-                  "rebounds": 12,
-                  "assists": 7,
-                  "fgm": 5,
-                  "fga": 14,
-                  "fg3m": 3,
-                  "fg3a": 8
-                },
-                {
-                  "team": "MIL",
-                  "name": "Tyler Herro",
-                  "points": 19,
-                  "rebounds": 5,
-                  "assists": 7,
-                  "fgm": 7,
-                  "fga": 18,
-                  "fg3m": 3,
-                  "fg3a": 8
-                },
-                {
-                  "team": "MIL",
-                  "name": "Kel'el Ware",
-                  "points": 18,
-                  "rebounds": 13,
-                  "assists": 2,
-                  "fgm": 7,
-                  "fga": 9,
-                  "fg3m": 0,
-                  "fg3a": 1
-                },
-                {
-                  "team": "NY",
-                  "name": "Josh Hart",
-                  "points": 17,
-                  "rebounds": 5,
-                  "assists": 3,
-                  "fgm": 5,
-                  "fga": 8,
-                  "fg3m": 5,
-                  "fg3a": 7
-                },
-                {
-                  "team": "NY",
-                  "name": "Mikal Bridges",
-                  "points": 16,
-                  "rebounds": 3,
-                  "assists": 2,
-                  "fgm": 6,
-                  "fga": 22,
-                  "fg3m": 4,
-                  "fg3a": 16
-                }
-              ]
-            }
-          },
-          {
-            "game_id": "401910081",
-            "away_team": {
-              "abbr": "LAL",
-              "name": "Los Angeles Lakers",
-              "score": 129
-            },
-            "home_team": {
-              "abbr": "NO",
-              "name": "New Orleans Pelicans",
-              "score": 123
-            },
-            "status": "Final",
-            "periods": 4,
-            "box_score": {
-              "line_score": {
-                "away": [
-                  30,
-                  33,
-                  29,
-                  37
-                ],
-                "home": [
-                  35,
-                  34,
-                  29,
-                  25
-                ]
-              },
-              "scorers": [
-                {
-                  "team": "LAL",
-                  "name": "Luka Doncic",
-                  "points": 45,
-                  "rebounds": 12,
-                  "assists": 11,
-                  "fgm": 13,
-                  "fga": 25,
-                  "fg3m": 7,
-                  "fg3a": 16
-                },
-                {
-                  "team": "NO",
-                  "name": "Bryce McGowens",
+                  "team": "CLE",
+                  "name": "Donovan Mitchell",
                   "points": 22,
                   "rebounds": 6,
-                  "assists": 3,
+                  "assists": 4,
                   "fgm": 9,
-                  "fga": 14,
-                  "fg3m": 3,
-                  "fg3a": 6
-                },
-                {
-                  "team": "NO",
-                  "name": "Trey Murphy III",
-                  "points": 21,
-                  "rebounds": 6,
-                  "assists": 3,
-                  "fgm": 6,
-                  "fga": 17,
-                  "fg3m": 3,
-                  "fg3a": 10
-                },
-                {
-                  "team": "LAL",
-                  "name": "Ziaire Williams",
-                  "points": 20,
-                  "rebounds": 4,
-                  "assists": 1,
-                  "fgm": 6,
-                  "fga": 12,
-                  "fg3m": 5,
-                  "fg3a": 8
-                },
-                {
-                  "team": "NO",
-                  "name": "Jeremiah Fears",
-                  "points": 20,
-                  "rebounds": 7,
-                  "assists": 10,
-                  "fgm": 8,
                   "fga": 21,
-                  "fg3m": 0,
-                  "fg3a": 3
-                },
-                {
-                  "team": "NO",
-                  "name": "Saddiq Bey",
-                  "points": 20,
-                  "rebounds": 4,
-                  "assists": 3,
-                  "fgm": 7,
-                  "fga": 15,
-                  "fg3m": 3,
-                  "fg3a": 8
-                }
-              ]
-            }
-          },
-          {
-            "game_id": "401910082",
-            "away_team": {
-              "abbr": "BKN",
-              "name": "Brooklyn Nets",
-              "score": 119
-            },
-            "home_team": {
-              "abbr": "OKC",
-              "name": "Oklahoma City Thunder",
-              "score": 111
-            },
-            "status": "Final",
-            "periods": 4,
-            "box_score": {
-              "line_score": {
-                "away": [
-                  25,
-                  36,
-                  23,
-                  35
-                ],
-                "home": [
-                  30,
-                  25,
-                  30,
-                  26
-                ]
-              },
-              "scorers": [
-                {
-                  "team": "BKN",
-                  "name": "Michael Porter Jr.",
-                  "points": 35,
-                  "rebounds": 7,
-                  "assists": 2,
-                  "fgm": 12,
-                  "fga": 23,
-                  "fg3m": 6,
-                  "fg3a": 12
-                },
-                {
-                  "team": "OKC",
-                  "name": "Shai Gilgeous-Alexander",
-                  "points": 33,
-                  "rebounds": 7,
-                  "assists": 8,
-                  "fgm": 9,
-                  "fga": 25,
                   "fg3m": 2,
                   "fg3a": 6
                 },
                 {
-                  "team": "BKN",
-                  "name": "Mikel Brown Jr.",
-                  "points": 24,
-                  "rebounds": 6,
-                  "assists": 3,
-                  "fgm": 8,
-                  "fga": 14,
-                  "fg3m": 5,
-                  "fg3a": 7
-                },
-                {
-                  "team": "OKC",
-                  "name": "Alex Caruso",
+                  "team": "CLE",
+                  "name": "James Harden",
                   "points": 19,
-                  "rebounds": 4,
-                  "assists": 4,
-                  "fgm": 7,
-                  "fga": 9,
-                  "fg3m": 2,
-                  "fg3a": 4
-                },
-                {
-                  "team": "BKN",
-                  "name": "Julius Randle",
-                  "points": 18,
                   "rebounds": 5,
-                  "assists": 7,
-                  "fgm": 6,
-                  "fga": 14,
-                  "fg3m": 0,
-                  "fg3a": 5
-                },
-                {
-                  "team": "OKC",
-                  "name": "Ajay Mitchell",
-                  "points": 13,
-                  "rebounds": 2,
-                  "assists": 4,
-                  "fgm": 5,
-                  "fga": 11,
-                  "fg3m": 1,
-                  "fg3a": 4
-                }
-              ]
-            }
-          },
-          {
-            "game_id": "401910085",
-            "away_team": {
-              "abbr": "IND",
-              "name": "Indiana Pacers",
-              "score": 127
-            },
-            "home_team": {
-              "abbr": "ATL",
-              "name": "Atlanta Hawks",
-              "score": 119
-            },
-            "status": "Final",
-            "periods": 4,
-            "box_score": {
-              "line_score": {
-                "away": [
-                  36,
-                  31,
-                  36,
-                  24
-                ],
-                "home": [
-                  35,
-                  28,
-                  29,
-                  27
-                ]
-              },
-              "scorers": [
-                {
-                  "team": "ATL",
-                  "name": "Jalen Johnson",
-                  "points": 26,
-                  "rebounds": 8,
-                  "assists": 4,
-                  "fgm": 12,
-                  "fga": 19,
-                  "fg3m": 1,
-                  "fg3a": 4
-                },
-                {
-                  "team": "IND",
-                  "name": "Pascal Siakam",
-                  "points": 24,
-                  "rebounds": 8,
-                  "assists": 2,
-                  "fgm": 10,
-                  "fga": 18,
-                  "fg3m": 3,
-                  "fg3a": 6
-                },
-                {
-                  "team": "IND",
-                  "name": "Aaron Nesmith",
-                  "points": 16,
-                  "rebounds": 4,
-                  "assists": 3,
+                  "assists": 9,
                   "fgm": 5,
                   "fga": 10,
-                  "fg3m": 2,
-                  "fg3a": 5
-                },
-                {
-                  "team": "ATL",
-                  "name": "Dyson Daniels",
-                  "points": 16,
-                  "rebounds": 7,
-                  "assists": 6,
-                  "fgm": 7,
-                  "fga": 11,
-                  "fg3m": 0,
-                  "fg3a": 3
-                },
-                {
-                  "team": "ATL",
-                  "name": "Corey Kispert",
-                  "points": 16,
-                  "rebounds": 2,
-                  "assists": 0,
-                  "fgm": 4,
-                  "fga": 4,
                   "fg3m": 4,
-                  "fg3a": 4
+                  "fg3a": 7
                 },
                 {
-                  "team": "ATL",
-                  "name": "Aaron Wiggins",
+                  "team": "CLE",
+                  "name": "Peyton Watson",
+                  "points": 18,
+                  "rebounds": 4,
+                  "assists": 2,
+                  "fgm": 7,
+                  "fga": 15,
+                  "fg3m": 1,
+                  "fg3a": 6
+                },
+                {
+                  "team": "CHI",
+                  "name": "Buddy Hield",
+                  "points": 17,
+                  "rebounds": 8,
+                  "assists": 1,
+                  "fgm": 5,
+                  "fga": 7,
+                  "fg3m": 5,
+                  "fg3a": 6
+                },
+                {
+                  "team": "CHI",
+                  "name": "Matas Buzelis",
                   "points": 16,
                   "rebounds": 4,
-                  "assists": 1,
-                  "fgm": 6,
-                  "fga": 13,
-                  "fg3m": 3,
-                  "fg3a": 7
+                  "assists": 3,
+                  "fgm": 4,
+                  "fga": 15,
+                  "fg3m": 1,
+                  "fg3a": 5
                 }
               ]
             }
           },
           {
-            "game_id": "401910088",
+            "game_id": "401910089",
             "away_team": {
-              "abbr": "TOR",
-              "name": "Toronto Raptors",
+              "abbr": "UTAH",
+              "name": "Utah Jazz",
               "score": 109
             },
             "home_team": {
-              "abbr": "SA",
-              "name": "San Antonio Spurs",
-              "score": 120
+              "abbr": "POR",
+              "name": "Portland Trail Blazers",
+              "score": 118
             },
             "status": "Final",
             "periods": 4,
@@ -2851,280 +3082,82 @@
               "line_score": {
                 "away": [
                   23,
-                  26,
-                  33,
-                  27
-                ],
-                "home": [
                   29,
                   24,
+                  33
+                ],
+                "home": [
+                  13,
+                  40,
                   33,
-                  34
-                ]
-              },
-              "scorers": [
-                {
-                  "team": "SA",
-                  "name": "Victor Wembanyama",
-                  "points": 34,
-                  "rebounds": 11,
-                  "assists": 5,
-                  "fgm": 11,
-                  "fga": 19,
-                  "fg3m": 3,
-                  "fg3a": 5
-                },
-                {
-                  "team": "SA",
-                  "name": "Dylan Harper",
-                  "points": 31,
-                  "rebounds": 4,
-                  "assists": 4,
-                  "fgm": 13,
-                  "fga": 19,
-                  "fg3m": 0,
-                  "fg3a": 4
-                },
-                {
-                  "team": "TOR",
-                  "name": "Allen Graves",
-                  "points": 25,
-                  "rebounds": 8,
-                  "assists": 3,
-                  "fgm": 9,
-                  "fga": 17,
-                  "fg3m": 3,
-                  "fg3a": 5
-                },
-                {
-                  "team": "TOR",
-                  "name": "Jamal Shead",
-                  "points": 23,
-                  "rebounds": 1,
-                  "assists": 9,
-                  "fgm": 7,
-                  "fga": 18,
-                  "fg3m": 2,
-                  "fg3a": 5
-                },
-                {
-                  "team": "SA",
-                  "name": "De'Aaron Fox",
-                  "points": 19,
-                  "rebounds": 3,
-                  "assists": 5,
-                  "fgm": 7,
-                  "fga": 11,
-                  "fg3m": 2,
-                  "fg3a": 4
-                },
-                {
-                  "team": "SA",
-                  "name": "Devin Vassell",
-                  "points": 17,
-                  "rebounds": 3,
-                  "assists": 3,
-                  "fgm": 7,
-                  "fga": 10,
-                  "fg3m": 2,
-                  "fg3a": 5
-                }
-              ]
-            }
-          },
-          {
-            "game_id": "401910083",
-            "away_team": {
-              "abbr": "SAC",
-              "name": "Sacramento Kings",
-              "score": 101
-            },
-            "home_team": {
-              "abbr": "PHX",
-              "name": "Phoenix Suns",
-              "score": 116
-            },
-            "status": "Final",
-            "periods": 4,
-            "box_score": {
-              "line_score": {
-                "away": [
-                  23,
-                  24,
-                  30,
-                  24
-                ],
-                "home": [
-                  25,
-                  39,
-                  30,
-                  22
-                ]
-              },
-              "scorers": [
-                {
-                  "team": "PHX",
-                  "name": "Devin Booker",
-                  "points": 31,
-                  "rebounds": 5,
-                  "assists": 4,
-                  "fgm": 10,
-                  "fga": 20,
-                  "fg3m": 3,
-                  "fg3a": 8
-                },
-                {
-                  "team": "SAC",
-                  "name": "Darius Acuff Jr.",
-                  "points": 23,
-                  "rebounds": 3,
-                  "assists": 4,
-                  "fgm": 8,
-                  "fga": 22,
-                  "fg3m": 4,
-                  "fg3a": 11
-                },
-                {
-                  "team": "SAC",
-                  "name": "Domantas Sabonis",
-                  "points": 21,
-                  "rebounds": 11,
-                  "assists": 6,
-                  "fgm": 9,
-                  "fga": 13,
-                  "fg3m": 0,
-                  "fg3a": 1
-                },
-                {
-                  "team": "PHX",
-                  "name": "Dillon Brooks",
-                  "points": 20,
-                  "rebounds": 3,
-                  "assists": 2,
-                  "fgm": 9,
-                  "fga": 14,
-                  "fg3m": 2,
-                  "fg3a": 4
-                },
-                {
-                  "team": "SAC",
-                  "name": "Emanuel Sharp",
-                  "points": 17,
-                  "rebounds": 4,
-                  "assists": 1,
-                  "fgm": 7,
-                  "fga": 9,
-                  "fg3m": 3,
-                  "fg3a": 5
-                },
-                {
-                  "team": "PHX",
-                  "name": "Collin Gillespie",
-                  "points": 17,
-                  "rebounds": 8,
-                  "assists": 4,
-                  "fgm": 7,
-                  "fga": 12,
-                  "fg3m": 3,
-                  "fg3a": 7
-                }
-              ]
-            }
-          },
-          {
-            "game_id": "401910084",
-            "away_team": {
-              "abbr": "MIN",
-              "name": "Minnesota Timberwolves",
-              "score": 124
-            },
-            "home_team": {
-              "abbr": "LAC",
-              "name": "LA Clippers",
-              "score": 122
-            },
-            "status": "Final",
-            "periods": 4,
-            "box_score": {
-              "line_score": {
-                "away": [
-                  19,
-                  31,
-                  42,
                   32
-                ],
-                "home": [
-                  36,
-                  37,
-                  26,
-                  23
                 ]
               },
               "scorers": [
                 {
-                  "team": "MIN",
-                  "name": "Bones Hyland",
-                  "points": 32,
-                  "rebounds": 2,
-                  "assists": 3,
-                  "fgm": 11,
-                  "fga": 17,
-                  "fg3m": 8,
-                  "fg3a": 11
-                },
-                {
-                  "team": "LAC",
-                  "name": "Keaton Wagler",
-                  "points": 29,
-                  "rebounds": 3,
-                  "assists": 4,
-                  "fgm": 8,
-                  "fga": 17,
-                  "fg3m": 4,
-                  "fg3a": 7
-                },
-                {
-                  "team": "LAC",
-                  "name": "Derrick Jones Jr.",
+                  "team": "POR",
+                  "name": "Deni Avdija",
                   "points": 27,
-                  "rebounds": 7,
-                  "assists": 0,
-                  "fgm": 9,
-                  "fga": 12,
-                  "fg3m": 4,
+                  "rebounds": 8,
+                  "assists": 10,
+                  "fgm": 6,
+                  "fga": 11,
+                  "fg3m": 3,
                   "fg3a": 6
                 },
                 {
-                  "team": "LAC",
-                  "name": "Brook Lopez",
+                  "team": "POR",
+                  "name": "Scoot Henderson",
                   "points": 26,
-                  "rebounds": 11,
+                  "rebounds": 3,
                   "assists": 2,
-                  "fgm": 8,
-                  "fga": 16,
+                  "fgm": 9,
+                  "fga": 15,
                   "fg3m": 4,
                   "fg3a": 7
                 },
                 {
-                  "team": "MIN",
-                  "name": "Joan Beringer",
-                  "points": 21,
-                  "rebounds": 12,
-                  "assists": 4,
+                  "team": "UTAH",
+                  "name": "Darryn Peterson",
+                  "points": 22,
+                  "rebounds": 2,
+                  "assists": 3,
                   "fgm": 7,
-                  "fga": 10,
-                  "fg3m": 0,
-                  "fg3a": 0
+                  "fga": 16,
+                  "fg3m": 1,
+                  "fg3a": 6
                 },
                 {
-                  "team": "MIN",
-                  "name": "Terrence Shannon Jr.",
-                  "points": 21,
-                  "rebounds": 2,
+                  "team": "UTAH",
+                  "name": "Keyonte George",
+                  "points": 19,
+                  "rebounds": 3,
+                  "assists": 3,
+                  "fgm": 5,
+                  "fga": 13,
+                  "fg3m": 1,
+                  "fg3a": 4
+                },
+                {
+                  "team": "POR",
+                  "name": "Toumani Camara",
+                  "points": 18,
+                  "rebounds": 8,
                   "assists": 1,
+                  "fgm": 7,
+                  "fga": 12,
+                  "fg3m": 4,
+                  "fg3a": 7
+                },
+                {
+                  "team": "UTAH",
+                  "name": "Cam Thomas",
+                  "points": 17,
+                  "rebounds": 0,
+                  "assists": 2,
                   "fgm": 6,
-                  "fga": 7,
-                  "fg3m": 3,
+                  "fga": 11,
+                  "fg3m": 2,
                   "fg3a": 3
                 }
               ]
@@ -3146,6 +3179,16 @@
           },
           {
             "rank": 2,
+            "team_name": "Miami Heat",
+            "team_abbr": "MIA",
+            "wins": 14,
+            "losses": 7,
+            "win_pct": 0.667,
+            "games_back": 3.0,
+            "streak": "W4"
+          },
+          {
+            "rank": 3,
             "team_name": "Detroit Pistons",
             "team_abbr": "DET",
             "wins": 14,
@@ -3153,16 +3196,6 @@
             "win_pct": 0.667,
             "games_back": 3.0,
             "streak": "W2"
-          },
-          {
-            "rank": 3,
-            "team_name": "Miami Heat",
-            "team_abbr": "MIA",
-            "wins": 13,
-            "losses": 7,
-            "win_pct": 0.65,
-            "games_back": 3.5,
-            "streak": "W3"
           },
           {
             "rank": 4,
@@ -3208,24 +3241,14 @@
             "rank": 8,
             "team_name": "Cleveland Cavaliers",
             "team_abbr": "CLE",
-            "wins": 9,
+            "wins": 10,
             "losses": 12,
-            "win_pct": 0.429,
-            "games_back": 8.0,
-            "streak": "L4"
+            "win_pct": 0.455,
+            "games_back": 7.5,
+            "streak": "W1"
           },
           {
             "rank": 9,
-            "team_name": "Chicago Bulls",
-            "team_abbr": "CHI",
-            "wins": 8,
-            "losses": 12,
-            "win_pct": 0.4,
-            "games_back": 8.5,
-            "streak": "W4"
-          },
-          {
-            "rank": 10,
             "team_name": "Toronto Raptors",
             "team_abbr": "TOR",
             "wins": 8,
@@ -3233,6 +3256,16 @@
             "win_pct": 0.381,
             "games_back": 9.0,
             "streak": "L2"
+          },
+          {
+            "rank": 10,
+            "team_name": "Chicago Bulls",
+            "team_abbr": "CHI",
+            "wins": 8,
+            "losses": 13,
+            "win_pct": 0.381,
+            "games_back": 9.0,
+            "streak": "L1"
           },
           {
             "rank": 11,
@@ -3249,10 +3282,10 @@
             "team_name": "Washington Wizards",
             "team_abbr": "WSH",
             "wins": 7,
-            "losses": 14,
-            "win_pct": 0.333,
-            "games_back": 10.0,
-            "streak": "L3"
+            "losses": 15,
+            "win_pct": 0.318,
+            "games_back": 10.5,
+            "streak": "L4"
           },
           {
             "rank": 13,
@@ -3330,11 +3363,11 @@
             "rank": 5,
             "team_name": "Portland Trail Blazers",
             "team_abbr": "POR",
-            "wins": 14,
+            "wins": 15,
             "losses": 7,
-            "win_pct": 0.667,
-            "games_back": 3.0,
-            "streak": "L1"
+            "win_pct": 0.682,
+            "games_back": 2.5,
+            "streak": "W1"
           },
           {
             "rank": 6,
@@ -3421,10 +3454,10 @@
             "team_name": "Utah Jazz",
             "team_abbr": "UTAH",
             "wins": 5,
-            "losses": 17,
-            "win_pct": 0.227,
-            "games_back": 12.5,
-            "streak": "W2"
+            "losses": 18,
+            "win_pct": 0.217,
+            "games_back": 13.0,
+            "streak": "L1"
           },
           {
             "rank": 15,
@@ -3468,7 +3501,7 @@
             "rank": 5,
             "player": "Giannis Antetokounmpo",
             "team": "MIA",
-            "value": 28.4
+            "value": 28.5
           },
           {
             "rank": 6,
@@ -3518,7 +3551,7 @@
             "rank": 3,
             "player": "Giannis Antetokounmpo",
             "team": "MIA",
-            "value": 12.8
+            "value": 12.9
           },
           {
             "rank": 4,
@@ -3530,7 +3563,7 @@
             "rank": 5,
             "player": "Donovan Clingan",
             "team": "POR",
-            "value": 11.3
+            "value": 11.5
           },
           {
             "rank": 6,
@@ -3558,23 +3591,23 @@
           },
           {
             "rank": 10,
-            "player": "Rudy Gobert",
-            "team": "MIN",
-            "value": 10.2
+            "player": "Anthony Davis",
+            "team": "WSH",
+            "value": 10.3
           }
         ],
         "assists": [
           {
             "rank": 1,
-            "player": "Jusuf Nurkic",
-            "team": "UTAH",
-            "value": 11.0
+            "player": "Josh Giddey",
+            "team": "CHI",
+            "value": 9.1
           },
           {
             "rank": 2,
-            "player": "Josh Giddey",
-            "team": "CHI",
-            "value": 9.4
+            "player": "Davion Mitchell",
+            "team": "MIA",
+            "value": 8.9
           },
           {
             "rank": 3,
@@ -3584,20 +3617,20 @@
           },
           {
             "rank": 4,
-            "player": "Tyrese Haliburton",
-            "team": "IND",
-            "value": 8.8
-          },
-          {
-            "rank": 5,
             "player": "Trae Young",
             "team": "WSH",
             "value": 8.8
           },
           {
+            "rank": 5,
+            "player": "Tyrese Haliburton",
+            "team": "IND",
+            "value": 8.8
+          },
+          {
             "rank": 6,
-            "player": "Davion Mitchell",
-            "team": "MIA",
+            "player": "Jusuf Nurkic",
+            "team": "UTAH",
             "value": 8.8
           },
           {
@@ -3627,36 +3660,6 @@
         ]
       },
       "schedule": [
-        {
-          "date": "2026-12-03",
-          "day_label": "Thu",
-          "games": [
-            {
-              "time": "12:30 AM",
-              "time_label": "12:30 AM",
-              "away": "WSH",
-              "away_name": "Washington Wizards",
-              "home": "MIA",
-              "home_name": "Miami Heat"
-            },
-            {
-              "time": "01:00 AM",
-              "time_label": "01:00 AM",
-              "away": "CLE",
-              "away_name": "Cleveland Cavaliers",
-              "home": "CHI",
-              "home_name": "Chicago Bulls"
-            },
-            {
-              "time": "03:00 AM",
-              "time_label": "03:00 AM",
-              "away": "UTAH",
-              "away_name": "Utah Jazz",
-              "home": "POR",
-              "home_name": "Portland Trail Blazers"
-            }
-          ]
-        },
         {
           "date": "2026-12-04",
           "day_label": "Fri",
@@ -3700,107 +3703,85 @@
               "home_name": "Portland Trail Blazers"
             }
           ]
+        },
+        {
+          "date": "2026-12-06",
+          "day_label": "Sun",
+          "games": [
+            {
+              "time": "08:30 PM",
+              "time_label": "08:30 PM",
+              "away": "PHX",
+              "away_name": "Phoenix Suns",
+              "home": "HOU",
+              "home_name": "Houston Rockets"
+            },
+            {
+              "time": "10:00 PM",
+              "time_label": "10:00 PM",
+              "away": "MIL",
+              "away_name": "Milwaukee Bucks",
+              "home": "UTAH",
+              "home_name": "Utah Jazz"
+            },
+            {
+              "time": "11:00 PM",
+              "time_label": "11:00 PM",
+              "away": "ORL",
+              "away_name": "Orlando Magic",
+              "home": "CLE",
+              "home_name": "Cleveland Cavaliers"
+            },
+            {
+              "time": "11:00 PM",
+              "time_label": "11:00 PM",
+              "away": "WSH",
+              "away_name": "Washington Wizards",
+              "home": "NY",
+              "home_name": "New York Knicks"
+            },
+            {
+              "time": "12:00 AM",
+              "time_label": "12:00 AM",
+              "away": "LAC",
+              "away_name": "LA Clippers",
+              "home": "MIN",
+              "home_name": "Minnesota Timberwolves"
+            },
+            {
+              "time": "12:00 AM",
+              "time_label": "12:00 AM",
+              "away": "LAL",
+              "away_name": "Los Angeles Lakers",
+              "home": "OKC",
+              "home_name": "Oklahoma City Thunder"
+            },
+            {
+              "time": "02:00 AM",
+              "time_label": "02:00 AM",
+              "away": "SAC",
+              "away_name": "Sacramento Kings",
+              "home": "DEN",
+              "home_name": "Denver Nuggets"
+            }
+          ]
         }
       ]
     },
     "epl": {
       "yesterday": {
-        "date": "2026-12-02",
+        "date": "2026-12-03",
         "games": [
           {
-            "match_id": 560663,
+            "match_id": 560662,
             "home_team": {
-              "abbr": "LIV",
-              "name": "Liverpool FC",
-              "score": 2
-            },
-            "away_team": {
-              "abbr": "SUN",
-              "name": "Sunderland AFC",
-              "score": 1
-            },
-            "status": "FINISHED",
-            "half_time_score": "1-1",
-            "box_score": {
-              "home_goals": [],
-              "away_goals": [],
-              "home_abbr": "LIV",
-              "away_abbr": "SUN"
-            }
-          },
-          {
-            "match_id": 560664,
-            "home_team": {
-              "abbr": "UNK",
-              "name": "Hull City AFC",
+              "abbr": "TOT",
+              "name": "Tottenham Hotspur FC",
               "score": 1
             },
             "away_team": {
-              "abbr": "NFO",
-              "name": "Nottingham Forest FC",
-              "score": 1
-            },
-            "status": "FINISHED",
-            "half_time_score": "1-1",
-            "box_score": {
-              "home_goals": [],
-              "away_goals": [],
-              "home_abbr": "UNK",
-              "away_abbr": "NFO"
-            }
-          },
-          {
-            "match_id": 560665,
-            "home_team": {
-              "abbr": "CHE",
-              "name": "Chelsea FC",
-              "score": 2
-            },
-            "away_team": {
-              "abbr": "CRY",
-              "name": "Crystal Palace FC",
-              "score": 1
-            },
-            "status": "FINISHED",
-            "half_time_score": "0-0",
-            "box_score": {
-              "home_goals": [],
-              "away_goals": [],
-              "home_abbr": "CHE",
-              "away_abbr": "CRY"
-            }
-          },
-          {
-            "match_id": 560669,
-            "home_team": {
-              "abbr": "MCI",
-              "name": "Manchester City FC",
-              "score": 2
-            },
-            "away_team": {
-              "abbr": "LEE",
-              "name": "Leeds United FC",
-              "score": 0
-            },
-            "status": "FINISHED",
-            "half_time_score": "2-0",
-            "box_score": {
-              "home_goals": [],
-              "away_goals": [],
-              "home_abbr": "MCI",
-              "away_abbr": "LEE"
-            }
-          },
-          {
-            "match_id": 560666,
-            "home_team": {
-              "abbr": "AVL",
-              "name": "Aston Villa FC",
-              "score": 2
-            },
-            "away_team": {
-              "abbr": "EVE",
-              "name": "Everton FC",
+              "abbr": "FUL",
+              "name": "Fulham FC",
               "score": 1
             },
             "status": "FINISHED",
@@ -3808,71 +3789,8 @@
             "box_score": {
               "home_goals": [],
               "away_goals": [],
-              "home_abbr": "AVL",
-              "away_abbr": "EVE"
-            }
-          },
-          {
-            "match_id": 560667,
-            "home_team": {
-              "abbr": "BRE",
-              "name": "Brentford FC",
-              "score": 1
-            },
-            "away_team": {
-              "abbr": "ARS",
-              "name": "Arsenal FC",
-              "score": 1
-            },
-            "status": "FINISHED",
-            "half_time_score": "0-1",
-            "box_score": {
-              "home_goals": [],
-              "away_goals": [],
-              "home_abbr": "BRE",
-              "away_abbr": "ARS"
-            }
-          },
-          {
-            "match_id": 560670,
-            "home_team": {
-              "abbr": "NEW",
-              "name": "Newcastle United FC",
-              "score": 2
-            },
-            "away_team": {
-              "abbr": "MUN",
-              "name": "Manchester United FC",
-              "score": 1
-            },
-            "status": "FINISHED",
-            "half_time_score": "1-0",
-            "box_score": {
-              "home_goals": [],
-              "away_goals": [],
-              "home_abbr": "NEW",
-              "away_abbr": "MUN"
-            }
-          },
-          {
-            "match_id": 560671,
-            "home_team": {
-              "abbr": "BOU",
-              "name": "AFC Bournemouth",
-              "score": 0
-            },
-            "away_team": {
-              "abbr": "BHA",
-              "name": "Brighton & Hove Albion FC",
-              "score": 0
-            },
-            "status": "FINISHED",
-            "half_time_score": "0-0",
-            "box_score": {
-              "home_goals": [],
-              "away_goals": [],
-              "home_abbr": "BOU",
-              "away_abbr": "BHA"
+              "home_abbr": "TOT",
+              "away_abbr": "FUL"
             }
           }
         ]
@@ -3979,6 +3897,20 @@
           },
           {
             "rank": 8,
+            "team": "TOT",
+            "team_name": "Tottenham Hotspur FC",
+            "played": 13,
+            "wins": 5,
+            "draws": 4,
+            "losses": 4,
+            "goals_for": 15,
+            "goals_against": 12,
+            "goal_diff": 3,
+            "points": 19,
+            "form": null
+          },
+          {
+            "rank": 9,
             "team": "CHE",
             "team_name": "Chelsea FC",
             "played": 13,
@@ -3992,7 +3924,7 @@
             "form": null
           },
           {
-            "rank": 9,
+            "rank": 10,
             "team": "NEW",
             "team_name": "Newcastle United FC",
             "played": 13,
@@ -4006,7 +3938,7 @@
             "form": null
           },
           {
-            "rank": 10,
+            "rank": 11,
             "team": "UNK",
             "team_name": "Hull City AFC",
             "played": 13,
@@ -4015,20 +3947,6 @@
             "losses": 3,
             "goals_for": 17,
             "goals_against": 14,
-            "goal_diff": 3,
-            "points": 18,
-            "form": null
-          },
-          {
-            "rank": 11,
-            "team": "TOT",
-            "team_name": "Tottenham Hotspur FC",
-            "played": 12,
-            "wins": 5,
-            "draws": 3,
-            "losses": 4,
-            "goals_for": 14,
-            "goals_against": 11,
             "goal_diff": 3,
             "points": 18,
             "form": null
@@ -4091,6 +4009,20 @@
           },
           {
             "rank": 16,
+            "team": "FUL",
+            "team_name": "Fulham FC",
+            "played": 13,
+            "wins": 2,
+            "draws": 6,
+            "losses": 5,
+            "goals_for": 13,
+            "goals_against": 16,
+            "goal_diff": -3,
+            "points": 12,
+            "form": null
+          },
+          {
+            "rank": 17,
             "team": "IPS",
             "team_name": "Ipswich Town FC",
             "played": 13,
@@ -4101,20 +4033,6 @@
             "goals_against": 26,
             "goal_diff": -9,
             "points": 12,
-            "form": null
-          },
-          {
-            "rank": 17,
-            "team": "FUL",
-            "team_name": "Fulham FC",
-            "played": 12,
-            "wins": 2,
-            "draws": 5,
-            "losses": 5,
-            "goals_for": 12,
-            "goals_against": 15,
-            "goal_diff": -3,
-            "points": 11,
             "form": null
           },
           {
@@ -4162,15 +4080,234 @@
         ]
       },
       "leaders": {
-        "goals": [],
+        "goals": [
+          {
+            "rank": 1,
+            "player": "Erling Haaland",
+            "team": "MCI",
+            "value": 11
+          },
+          {
+            "rank": 2,
+            "player": "Alexander Isak",
+            "team": "LIV",
+            "value": 7
+          },
+          {
+            "rank": 3,
+            "player": "Thierno Barry",
+            "team": "EVE",
+            "value": 6
+          },
+          {
+            "rank": 4,
+            "player": "Marcus Tavernier",
+            "team": "BOU",
+            "value": 6
+          },
+          {
+            "rank": 5,
+            "player": "Harvey Barnes",
+            "team": "NEW",
+            "value": 6
+          },
+          {
+            "rank": 6,
+            "player": "Nicolas Jackson",
+            "team": "AVL",
+            "value": 6
+          },
+          {
+            "rank": 7,
+            "player": "Evanilson",
+            "team": "BOU",
+            "value": 6
+          },
+          {
+            "rank": 8,
+            "player": "Oliver McBurnie",
+            "team": "UNK",
+            "value": 6
+          },
+          {
+            "rank": 9,
+            "player": "João Pedro",
+            "team": "CHE",
+            "value": 5
+          },
+          {
+            "rank": 10,
+            "player": "Morgan Rogers",
+            "team": "CHE",
+            "value": 5
+          }
+        ],
         "assists": []
       },
-      "schedule": []
+      "schedule": [
+        {
+          "date": "2026-12-05",
+          "day_label": "Sat",
+          "games": [
+            {
+              "time": "07:30",
+              "time_label": "07:30 AM ET",
+              "home": "CHE",
+              "away": "LIV",
+              "broadcast": ""
+            },
+            {
+              "time": "10:00",
+              "time_label": "10:00 AM ET",
+              "home": "MUN",
+              "away": "UNK",
+              "broadcast": ""
+            },
+            {
+              "time": "10:00",
+              "time_label": "10:00 AM ET",
+              "home": "LEE",
+              "away": "IPS",
+              "broadcast": ""
+            },
+            {
+              "time": "10:00",
+              "time_label": "10:00 AM ET",
+              "home": "BOU",
+              "away": "UNK",
+              "broadcast": ""
+            },
+            {
+              "time": "10:00",
+              "time_label": "10:00 AM ET",
+              "home": "AVL",
+              "away": "CRY",
+              "broadcast": ""
+            },
+            {
+              "time": "12:30",
+              "time_label": "12:30 PM ET",
+              "home": "NFO",
+              "away": "BHA",
+              "broadcast": ""
+            },
+            {
+              "time": "15:00",
+              "time_label": "03:00 PM ET",
+              "home": "BRE",
+              "away": "MCI",
+              "broadcast": ""
+            }
+          ]
+        },
+        {
+          "date": "2026-12-06",
+          "day_label": "Sun",
+          "games": [
+            {
+              "time": "09:00",
+              "time_label": "09:00 AM ET",
+              "home": "NEW",
+              "away": "SUN",
+              "broadcast": ""
+            },
+            {
+              "time": "09:00",
+              "time_label": "09:00 AM ET",
+              "home": "EVE",
+              "away": "FUL",
+              "broadcast": ""
+            },
+            {
+              "time": "11:30",
+              "time_label": "11:30 AM ET",
+              "home": "TOT",
+              "away": "ARS",
+              "broadcast": ""
+            }
+          ]
+        }
+      ]
     },
     "nfl": {
       "yesterday": {
-        "date": "2026-12-02",
-        "games": []
+        "date": "2026-12-03",
+        "games": [
+          {
+            "game_id": "401873096",
+            "away_team": {
+              "abbr": "KC",
+              "name": "Kansas City Chiefs",
+              "score": 17
+            },
+            "home_team": {
+              "abbr": "LAR",
+              "name": "Los Angeles Rams",
+              "score": 10
+            },
+            "status": "Final",
+            "box_score": {
+              "line_score": {
+                "away": [
+                  0,
+                  9,
+                  0,
+                  8
+                ],
+                "home": [
+                  0,
+                  7,
+                  3,
+                  0
+                ]
+              },
+              "scorers": [
+                {
+                  "team": "KC",
+                  "name": "Patrick Mahomes",
+                  "points": 315,
+                  "stat_line": "315 yds, 0 TD, 2 INT",
+                  "stat_type": "passing"
+                },
+                {
+                  "team": "KC",
+                  "name": "Kenneth Walker III",
+                  "points": 60,
+                  "stat_line": "20 car, 60 yds, 1 TD",
+                  "stat_type": "rushing"
+                },
+                {
+                  "team": "KC",
+                  "name": "Josh Downs",
+                  "points": 86,
+                  "stat_line": "8 rec, 86 yds, 0 TD",
+                  "stat_type": "receiving"
+                },
+                {
+                  "team": "LAR",
+                  "name": "Matthew Stafford",
+                  "points": 126,
+                  "stat_line": "126 yds, 1 TD, 0 INT",
+                  "stat_type": "passing"
+                },
+                {
+                  "team": "LAR",
+                  "name": "Blake Corum",
+                  "points": 107,
+                  "stat_line": "19 car, 107 yds, 0 TD",
+                  "stat_type": "rushing"
+                },
+                {
+                  "team": "LAR",
+                  "name": "Tyler Higbee",
+                  "points": 33,
+                  "stat_line": "2 rec, 33 yds, 0 TD",
+                  "stat_type": "receiving"
+                }
+              ]
+            }
+          }
+        ]
       },
       "standings": {},
       "leaders": {
@@ -4189,51 +4326,51 @@
           },
           {
             "rank": 3,
+            "player": "Patrick Mahomes",
+            "team": "KC",
+            "value": 3198.0
+          },
+          {
+            "rank": 4,
             "player": "Jordan Love",
             "team": "GB",
             "value": 3036.0
           },
           {
-            "rank": 4,
+            "rank": 5,
             "player": "Jared Goff",
             "team": "DET",
             "value": 3029.0
           },
           {
-            "rank": 5,
+            "rank": 6,
             "player": "C.J. Stroud",
             "team": "HOU",
             "value": 3002.0
           },
           {
-            "rank": 6,
+            "rank": 7,
             "player": "Kirk Cousins",
             "team": "MIN",
             "value": 2968.0
           },
           {
-            "rank": 7,
+            "rank": 8,
             "player": "Bryce Young",
             "team": "CAR",
             "value": 2955.0
           },
           {
-            "rank": 8,
-            "player": "Patrick Mahomes",
-            "team": "KC",
-            "value": 2883.0
-          },
-          {
             "rank": 9,
-            "player": "Trevor Lawrence",
-            "team": "JAX",
-            "value": 2843.0
+            "player": "Matthew Stafford",
+            "team": "LAR",
+            "value": 2889.0
           },
           {
             "rank": 10,
-            "player": "Matthew Stafford",
-            "team": "LAR",
-            "value": 2763.0
+            "player": "Trevor Lawrence",
+            "team": "JAX",
+            "value": 2843.0
           }
         ],
         "rushing_yards": [
@@ -4269,21 +4406,21 @@
           },
           {
             "rank": 6,
+            "player": "Kenneth Walker III",
+            "team": "KC",
+            "value": 932.0
+          },
+          {
+            "rank": 7,
             "player": "Jonathan Taylor",
             "team": "IND",
             "value": 893.0
           },
           {
-            "rank": 7,
+            "rank": 8,
             "player": "Derrick Henry",
             "team": "BAL",
             "value": 876.0
-          },
-          {
-            "rank": 8,
-            "player": "Kenneth Walker III",
-            "team": "KC",
-            "value": 872.0
           },
           {
             "rank": 9,
@@ -4293,9 +4430,9 @@
           },
           {
             "rank": 10,
-            "player": "Tony Pollard",
-            "team": "TEN",
-            "value": 813.0
+            "player": "Blake Corum",
+            "team": "LAR",
+            "value": 838.0
           }
         ],
         "receiving_yards": [
@@ -4399,26 +4536,26 @@
           },
           {
             "rank": 7,
+            "player": "Kenneth Walker III",
+            "team": "KC",
+            "value": 12.0
+          },
+          {
+            "rank": 8,
             "player": "Josh Allen",
             "team": "BUF",
             "value": 11.0
           },
           {
-            "rank": 8,
+            "rank": 9,
             "player": "James Cook III",
             "team": "BUF",
             "value": 11.0
           },
           {
-            "rank": 9,
+            "rank": 10,
             "player": "Jaxon Smith-Njigba",
             "team": "SEA",
-            "value": 11.0
-          },
-          {
-            "rank": 10,
-            "player": "Kenneth Walker III",
-            "team": "KC",
             "value": 11.0
           }
         ],
@@ -4479,9 +4616,9 @@
           },
           {
             "rank": 10,
-            "player": "Jacob Martin",
-            "team": "TEN",
-            "value": 8.5
+            "player": "George Karlaftis",
+            "team": "KC",
+            "value": 9.0
           }
         ],
         "interceptions": [
@@ -4523,45 +4660,31 @@
           },
           {
             "rank": 7,
+            "player": "Quentin Lake",
+            "team": "LAR",
+            "value": 4.0
+          },
+          {
+            "rank": 8,
             "player": "Zyon McCollum",
             "team": "TB",
             "value": 4.0
           },
           {
-            "rank": 8,
+            "rank": 9,
             "player": "Renardo Green",
             "team": "SF",
             "value": 4.0
           },
           {
-            "rank": 9,
+            "rank": 10,
             "player": "Jourdan Lewis",
             "team": "JAX",
-            "value": 3.0
-          },
-          {
-            "rank": 10,
-            "player": "Denzel Ward",
-            "team": "CLE",
             "value": 3.0
           }
         ]
       },
       "schedule": [
-        {
-          "date": "2026-12-03",
-          "day_label": "Thu",
-          "games": [
-            {
-              "time": "2026-12-04T01:15Z",
-              "time_label": "08:15 PM ET",
-              "away": "KC",
-              "away_name": "Kansas City Chiefs",
-              "home": "LAR",
-              "home_name": "Los Angeles Rams"
-            }
-          ]
-        },
         {
           "date": "2026-12-06",
           "day_label": "Sun",
@@ -4675,6 +4798,20 @@
               "away_name": "Dallas Cowboys",
               "home": "SEA",
               "home_name": "Seattle Seahawks"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-10",
+          "day_label": "Thu",
+          "games": [
+            {
+              "time": "2026-12-11T01:15Z",
+              "time_label": "08:15 PM ET",
+              "away": "MIN",
+              "away_name": "Minnesota Vikings",
+              "home": "NE",
+              "home_name": "New England Patriots"
             }
           ]
         }
