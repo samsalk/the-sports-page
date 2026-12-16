@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T03:19:56.335914-05:00",
+  "generated_at": "2026-12-15T23:37:23.751625-05:00",
   "date_label": "Tuesday, December 15, 2026",
   "leagues": {
     "mlb": {
@@ -997,8 +997,8 @@
                 "home": []
               },
               "shots": {
-                "away": 19,
-                "home": 21
+                "away": 20,
+                "home": 23
               },
               "goalies": [
                 {
@@ -1011,16 +1011,16 @@
                 {
                   "team": "BUF",
                   "name": "C. Ellis",
-                  "saves": 18,
-                  "shots": 21,
-                  "save_pct": 0.857
+                  "saves": 20,
+                  "shots": 23,
+                  "save_pct": 0.87
                 },
                 {
                   "team": "OTT",
                   "name": "S. Ersson",
-                  "saves": 15,
-                  "shots": 19,
-                  "save_pct": 0.789
+                  "saves": 16,
+                  "shots": 20,
+                  "save_pct": 0.8
                 },
                 {
                   "team": "OTT",
@@ -1195,7 +1195,7 @@
                 "home": []
               },
               "shots": {
-                "away": 20,
+                "away": 21,
                 "home": 20
               },
               "goalies": [
@@ -1223,9 +1223,9 @@
                 {
                   "team": "MTL",
                   "name": "J. Dobes",
-                  "saves": 19,
-                  "shots": 20,
-                  "save_pct": 0.95
+                  "saves": 20,
+                  "shots": 21,
+                  "save_pct": 0.952
                 }
               ],
               "scorers": [
@@ -1480,40 +1480,40 @@
             "rank": 1,
             "team": "CAR",
             "team_name": "Carolina Hurricanes",
-            "wins": 25,
+            "wins": 26,
             "losses": 4,
             "ot_losses": 3,
-            "points": 53,
-            "games_played": 32,
-            "win_pct": 0.828,
+            "points": 55,
+            "games_played": 33,
+            "win_pct": 0.833,
             "games_behind": 0.0,
-            "streak": "W4"
+            "streak": "W5"
           },
           {
             "rank": 2,
             "team": "NJD",
             "team_name": "New Jersey Devils",
             "wins": 25,
-            "losses": 8,
+            "losses": 9,
             "ot_losses": 0,
             "points": 50,
-            "games_played": 33,
-            "win_pct": 0.758,
-            "games_behind": 1.5,
-            "streak": "W10"
+            "games_played": 34,
+            "win_pct": 0.735,
+            "games_behind": 2.5,
+            "streak": "L1"
           },
           {
             "rank": 3,
             "team": "NYR",
             "team_name": "New York Rangers",
-            "wins": 17,
+            "wins": 18,
             "losses": 14,
             "ot_losses": 2,
-            "points": 36,
-            "games_played": 33,
-            "win_pct": 0.545,
+            "points": 38,
+            "games_played": 34,
+            "win_pct": 0.559,
             "games_behind": 8.5,
-            "streak": "W2"
+            "streak": "W3"
           },
           {
             "rank": 4,
@@ -1525,7 +1525,7 @@
             "points": 35,
             "games_played": 32,
             "win_pct": 0.547,
-            "games_behind": 9.0,
+            "games_behind": 10.0,
             "streak": "OT1"
           },
           {
@@ -1538,11 +1538,24 @@
             "points": 34,
             "games_played": 30,
             "win_pct": 0.567,
-            "games_behind": 9.5,
+            "games_behind": 10.5,
             "streak": "W4"
           },
           {
             "rank": 6,
+            "team": "PIT",
+            "team_name": "Pittsburgh Penguins",
+            "wins": 14,
+            "losses": 18,
+            "ot_losses": 2,
+            "points": 30,
+            "games_played": 34,
+            "win_pct": 0.441,
+            "games_behind": 12.5,
+            "streak": "W2"
+          },
+          {
+            "rank": 7,
             "team": "PHI",
             "team_name": "Philadelphia Flyers",
             "wins": 12,
@@ -1551,34 +1564,127 @@
             "points": 30,
             "games_played": 35,
             "win_pct": 0.429,
-            "games_behind": 11.5,
+            "games_behind": 12.5,
             "streak": "W2"
           },
           {
-            "rank": 7,
+            "rank": 8,
             "team": "CBJ",
             "team_name": "Columbus Blue Jackets",
             "wins": 14,
-            "losses": 16,
+            "losses": 17,
             "ot_losses": 1,
             "points": 29,
+            "games_played": 32,
+            "win_pct": 0.453,
+            "games_behind": 13.0,
+            "streak": "L3"
+          }
+        ],
+        "Central": [
+          {
+            "rank": 1,
+            "team": "MIN",
+            "team_name": "Minnesota Wild",
+            "wins": 23,
+            "losses": 7,
+            "ot_losses": 6,
+            "points": 52,
+            "games_played": 36,
+            "win_pct": 0.722,
+            "games_behind": 0.0,
+            "streak": "W2"
+          },
+          {
+            "rank": 2,
+            "team": "COL",
+            "team_name": "Colorado Avalanche",
+            "wins": 20,
+            "losses": 9,
+            "ot_losses": 4,
+            "points": 44,
+            "games_played": 33,
+            "win_pct": 0.667,
+            "games_behind": 4.0,
+            "streak": "OT1"
+          },
+          {
+            "rank": 3,
+            "team": "DAL",
+            "team_name": "Dallas Stars",
+            "wins": 20,
+            "losses": 9,
+            "ot_losses": 2,
+            "points": 42,
             "games_played": 31,
-            "win_pct": 0.468,
-            "games_behind": 12.0,
-            "streak": "L2"
+            "win_pct": 0.677,
+            "games_behind": 5.0,
+            "streak": "W3"
+          },
+          {
+            "rank": 4,
+            "team": "NSH",
+            "team_name": "Nashville Predators",
+            "wins": 17,
+            "losses": 10,
+            "ot_losses": 7,
+            "points": 41,
+            "games_played": 34,
+            "win_pct": 0.603,
+            "games_behind": 5.5,
+            "streak": "L1"
+          },
+          {
+            "rank": 5,
+            "team": "UTA",
+            "team_name": "Utah Mammoth",
+            "wins": 19,
+            "losses": 13,
+            "ot_losses": 3,
+            "points": 41,
+            "games_played": 35,
+            "win_pct": 0.586,
+            "games_behind": 5.5,
+            "streak": "W3"
+          },
+          {
+            "rank": 6,
+            "team": "WPG",
+            "team_name": "Winnipeg Jets",
+            "wins": 17,
+            "losses": 14,
+            "ot_losses": 5,
+            "points": 39,
+            "games_played": 36,
+            "win_pct": 0.542,
+            "games_behind": 6.5,
+            "streak": "W1"
+          },
+          {
+            "rank": 7,
+            "team": "STL",
+            "team_name": "St. Louis Blues",
+            "wins": 17,
+            "losses": 14,
+            "ot_losses": 4,
+            "points": 38,
+            "games_played": 35,
+            "win_pct": 0.543,
+            "games_behind": 7.0,
+            "streak": "OT1"
           },
           {
             "rank": 8,
-            "team": "PIT",
-            "team_name": "Pittsburgh Penguins",
-            "wins": 13,
-            "losses": 18,
+            "team": "CHI",
+            "team_name": "Chicago Blackhawks",
+            "wins": 12,
+            "losses": 20,
             "ot_losses": 2,
-            "points": 28,
-            "games_played": 33,
-            "win_pct": 0.424,
-            "games_behind": 12.5,
-            "streak": "W1"
+            "points": 26,
+            "games_played": 34,
+            "win_pct": 0.382,
+            "games_behind": 13.0,
+            "streak": "L6"
           }
         ],
         "Pacific": [
@@ -1638,14 +1744,14 @@
             "rank": 5,
             "team": "SEA",
             "team_name": "Seattle Kraken",
-            "wins": 14,
+            "wins": 15,
             "losses": 13,
             "ot_losses": 4,
-            "points": 32,
-            "games_played": 31,
-            "win_pct": 0.516,
-            "games_behind": 10.0,
-            "streak": "OT1"
+            "points": 34,
+            "games_played": 32,
+            "win_pct": 0.531,
+            "games_behind": 9.0,
+            "streak": "W1"
           },
           {
             "rank": 6,
@@ -1653,25 +1759,25 @@
             "team_name": "Calgary Flames",
             "wins": 14,
             "losses": 18,
-            "ot_losses": 2,
-            "points": 30,
-            "games_played": 34,
-            "win_pct": 0.441,
-            "games_behind": 11.0,
-            "streak": "L1"
+            "ot_losses": 3,
+            "points": 31,
+            "games_played": 35,
+            "win_pct": 0.443,
+            "games_behind": 10.5,
+            "streak": "OT1"
           },
           {
             "rank": 7,
             "team": "LAK",
             "team_name": "Los Angeles Kings",
             "wins": 13,
-            "losses": 15,
+            "losses": 16,
             "ot_losses": 2,
             "points": 28,
-            "games_played": 30,
-            "win_pct": 0.467,
+            "games_played": 31,
+            "win_pct": 0.452,
             "games_behind": 12.0,
-            "streak": "L2"
+            "streak": "L3"
           },
           {
             "rank": 8,
@@ -1685,112 +1791,6 @@
             "win_pct": 0.222,
             "games_behind": 18.0,
             "streak": "L1"
-          }
-        ],
-        "Central": [
-          {
-            "rank": 1,
-            "team": "MIN",
-            "team_name": "Minnesota Wild",
-            "wins": 22,
-            "losses": 7,
-            "ot_losses": 6,
-            "points": 50,
-            "games_played": 35,
-            "win_pct": 0.714,
-            "games_behind": 0.0,
-            "streak": "W1"
-          },
-          {
-            "rank": 2,
-            "team": "COL",
-            "team_name": "Colorado Avalanche",
-            "wins": 20,
-            "losses": 9,
-            "ot_losses": 4,
-            "points": 44,
-            "games_played": 33,
-            "win_pct": 0.667,
-            "games_behind": 3.0,
-            "streak": "OT1"
-          },
-          {
-            "rank": 3,
-            "team": "DAL",
-            "team_name": "Dallas Stars",
-            "wins": 20,
-            "losses": 9,
-            "ot_losses": 2,
-            "points": 42,
-            "games_played": 31,
-            "win_pct": 0.677,
-            "games_behind": 4.0,
-            "streak": "W3"
-          },
-          {
-            "rank": 4,
-            "team": "NSH",
-            "team_name": "Nashville Predators",
-            "wins": 17,
-            "losses": 9,
-            "ot_losses": 7,
-            "points": 41,
-            "games_played": 33,
-            "win_pct": 0.621,
-            "games_behind": 4.5,
-            "streak": "W2"
-          },
-          {
-            "rank": 5,
-            "team": "UTA",
-            "team_name": "Utah Mammoth",
-            "wins": 19,
-            "losses": 13,
-            "ot_losses": 3,
-            "points": 41,
-            "games_played": 35,
-            "win_pct": 0.586,
-            "games_behind": 4.5,
-            "streak": "W3"
-          },
-          {
-            "rank": 6,
-            "team": "STL",
-            "team_name": "St. Louis Blues",
-            "wins": 17,
-            "losses": 14,
-            "ot_losses": 3,
-            "points": 37,
-            "games_played": 34,
-            "win_pct": 0.544,
-            "games_behind": 6.5,
-            "streak": "L3"
-          },
-          {
-            "rank": 7,
-            "team": "WPG",
-            "team_name": "Winnipeg Jets",
-            "wins": 16,
-            "losses": 14,
-            "ot_losses": 5,
-            "points": 37,
-            "games_played": 35,
-            "win_pct": 0.529,
-            "games_behind": 6.5,
-            "streak": "L1"
-          },
-          {
-            "rank": 8,
-            "team": "CHI",
-            "team_name": "Chicago Blackhawks",
-            "wins": 12,
-            "losses": 20,
-            "ot_losses": 2,
-            "points": 26,
-            "games_played": 34,
-            "win_pct": 0.382,
-            "games_behind": 12.0,
-            "streak": "L6"
           }
         ],
         "Atlantic": [
@@ -1813,25 +1813,25 @@
             "team_name": "Florida Panthers",
             "wins": 20,
             "losses": 10,
-            "ot_losses": 4,
-            "points": 44,
-            "games_played": 34,
-            "win_pct": 0.647,
-            "games_behind": 2.5,
-            "streak": "OT1"
+            "ot_losses": 5,
+            "points": 45,
+            "games_played": 35,
+            "win_pct": 0.643,
+            "games_behind": 2.0,
+            "streak": "OT2"
           },
           {
             "rank": 3,
             "team": "TBL",
             "team_name": "Tampa Bay Lightning",
             "wins": 18,
-            "losses": 10,
+            "losses": 11,
             "ot_losses": 4,
             "points": 40,
-            "games_played": 32,
-            "win_pct": 0.625,
+            "games_played": 33,
+            "win_pct": 0.606,
             "games_behind": 4.5,
-            "streak": "W1"
+            "streak": "L1"
           },
           {
             "rank": 4,
@@ -1850,27 +1850,27 @@
             "rank": 5,
             "team": "BOS",
             "team_name": "Boston Bruins",
-            "wins": 18,
+            "wins": 19,
             "losses": 13,
             "ot_losses": 1,
-            "points": 37,
-            "games_played": 32,
-            "win_pct": 0.578,
-            "games_behind": 6.0,
-            "streak": "L2"
+            "points": 39,
+            "games_played": 33,
+            "win_pct": 0.591,
+            "games_behind": 5.0,
+            "streak": "W1"
           },
           {
             "rank": 6,
             "team": "BUF",
             "team_name": "Buffalo Sabres",
-            "wins": 15,
+            "wins": 16,
             "losses": 13,
             "ot_losses": 5,
-            "points": 35,
-            "games_played": 33,
-            "win_pct": 0.53,
-            "games_behind": 7.0,
-            "streak": "W2"
+            "points": 37,
+            "games_played": 34,
+            "win_pct": 0.544,
+            "games_behind": 6.0,
+            "streak": "W3"
           },
           {
             "rank": 7,
@@ -1878,25 +1878,25 @@
             "team_name": "Toronto Maple Leafs",
             "wins": 12,
             "losses": 17,
-            "ot_losses": 5,
-            "points": 29,
-            "games_played": 34,
-            "win_pct": 0.426,
-            "games_behind": 10.0,
-            "streak": "L1"
+            "ot_losses": 6,
+            "points": 30,
+            "games_played": 35,
+            "win_pct": 0.429,
+            "games_behind": 9.5,
+            "streak": "OT1"
           },
           {
             "rank": 8,
             "team": "DET",
             "team_name": "Detroit Red Wings",
-            "wins": 10,
+            "wins": 11,
             "losses": 17,
             "ot_losses": 5,
-            "points": 25,
-            "games_played": 32,
-            "win_pct": 0.391,
-            "games_behind": 12.0,
-            "streak": "OT2"
+            "points": 27,
+            "games_played": 33,
+            "win_pct": 0.409,
+            "games_behind": 11.0,
+            "streak": "W1"
           }
         ]
       },
@@ -1912,113 +1912,14 @@
           "day_label": "Tue",
           "games": [
             {
-              "time": "19:00",
-              "time_label": "07:00 PM ET",
-              "away": "FLA",
-              "away_name": "Florida Panthers",
-              "away_record": "20-10-4",
-              "home": "BOS",
-              "home_name": "Boston Bruins",
-              "home_record": "18-13-1",
-              "broadcast": "TNT"
-            },
-            {
-              "time": "19:00",
-              "time_label": "07:00 PM ET",
-              "away": "CGY",
-              "away_name": "Calgary Flames",
-              "away_record": "14-18-2",
-              "home": "BUF",
-              "home_name": "Buffalo Sabres",
-              "home_record": "15-13-5",
-              "broadcast": "SNW"
-            },
-            {
-              "time": "19:00",
-              "time_label": "07:00 PM ET",
-              "away": "NYR",
-              "away_name": "New York Rangers",
-              "away_record": "17-14-2",
-              "home": "NJD",
-              "home_name": "New Jersey Devils",
-              "home_record": "25-8-0",
-              "broadcast": "MSGSN2"
-            },
-            {
-              "time": "19:00",
-              "time_label": "07:00 PM ET",
-              "away": "TBL",
-              "away_name": "Tampa Bay Lightning",
-              "away_record": "18-10-4",
-              "home": "PIT",
-              "home_name": "Pittsburgh Penguins",
-              "home_record": "13-18-2",
-              "broadcast": "The Spot"
-            },
-            {
-              "time": "19:00",
-              "time_label": "07:00 PM ET",
-              "away": "CAR",
-              "away_name": "Carolina Hurricanes",
-              "away_record": "25-4-3",
-              "home": "CBJ",
-              "home_name": "Columbus Blue Jackets",
-              "home_record": "14-16-1",
-              "broadcast": "HHN"
-            },
-            {
-              "time": "19:30",
-              "time_label": "07:30 PM ET",
-              "away": "LAK",
-              "away_name": "Los Angeles Kings",
-              "away_record": "13-15-2",
-              "home": "DET",
-              "home_name": "Detroit Red Wings",
-              "home_record": "10-17-5",
-              "broadcast": "ESPN+"
-            },
-            {
-              "time": "20:00",
-              "time_label": "08:00 PM ET",
-              "away": "WPG",
-              "away_name": "Winnipeg Jets",
-              "away_record": "16-14-5",
-              "home": "STL",
-              "home_name": "St. Louis Blues",
-              "home_record": "17-14-3",
-              "broadcast": "TSN3"
-            },
-            {
-              "time": "20:00",
-              "time_label": "08:00 PM ET",
-              "away": "SEA",
-              "away_name": "Seattle Kraken",
-              "away_record": "14-13-4",
-              "home": "NSH",
-              "home_name": "Nashville Predators",
-              "home_record": "17-9-7",
-              "broadcast": "Prime Video"
-            },
-            {
-              "time": "20:00",
-              "time_label": "08:00 PM ET",
-              "away": "TOR",
-              "away_name": "Toronto Maple Leafs",
-              "away_record": "12-17-5",
-              "home": "MIN",
-              "home_name": "Minnesota Wild",
-              "home_record": "22-7-6",
-              "broadcast": "TSN4"
-            },
-            {
               "time": "21:00",
               "time_label": "09:00 PM ET",
               "away": "NYI",
               "away_name": "New York Islanders",
-              "away_record": "14-11-7",
+              "away_record": "",
               "home": "UTA",
               "home_name": "Utah Mammoth",
-              "home_record": "19-13-3",
+              "home_record": "",
               "broadcast": "Mammoth+"
             },
             {
@@ -2026,10 +1927,10 @@
               "time_label": "09:30 PM ET",
               "away": "WSH",
               "away_name": "Washington Capitals",
-              "away_record": "17-13-0",
+              "away_record": "",
               "home": "DAL",
               "home_name": "Dallas Stars",
-              "home_record": "20-9-2",
+              "home_record": "",
               "broadcast": "TNT"
             }
           ]
@@ -2043,7 +1944,7 @@
               "time_label": "07:30 PM ET",
               "away": "NYR",
               "away_name": "New York Rangers",
-              "away_record": "17-14-2",
+              "away_record": "18-14-2",
               "home": "PHI",
               "home_name": "Philadelphia Flyers",
               "home_record": "12-17-6",
@@ -2093,10 +1994,10 @@
               "time_label": "07:00 PM ET",
               "away": "STL",
               "away_name": "St. Louis Blues",
-              "away_record": "17-14-3",
+              "away_record": "17-14-4",
               "home": "BOS",
               "home_name": "Boston Bruins",
-              "home_record": "18-13-1",
+              "home_record": "19-13-1",
               "broadcast": "TVAS"
             },
             {
@@ -2104,10 +2005,10 @@
               "time_label": "07:00 PM ET",
               "away": "CGY",
               "away_name": "Calgary Flames",
-              "away_record": "14-18-2",
+              "away_record": "14-18-3",
               "home": "TBL",
               "home_name": "Tampa Bay Lightning",
-              "home_record": "18-10-4",
+              "home_record": "18-11-4",
               "broadcast": "SNW"
             },
             {
@@ -2115,10 +2016,10 @@
               "time_label": "07:00 PM ET",
               "away": "LAK",
               "away_name": "Los Angeles Kings",
-              "away_record": "13-15-2",
+              "away_record": "13-16-2",
               "home": "PIT",
               "home_name": "Pittsburgh Penguins",
-              "home_record": "13-18-2",
+              "home_record": "14-18-2",
               "broadcast": "ABTV "
             },
             {
@@ -2126,7 +2027,7 @@
               "time_label": "07:00 PM ET",
               "away": "DET",
               "away_name": "Detroit Red Wings",
-              "away_record": "10-17-5",
+              "away_record": "11-17-5",
               "home": "WSH",
               "home_name": "Washington Capitals",
               "home_record": "17-13-0",
@@ -2137,10 +2038,10 @@
               "time_label": "07:00 PM ET",
               "away": "SEA",
               "away_name": "Seattle Kraken",
-              "away_record": "14-13-4",
+              "away_record": "15-13-4",
               "home": "CBJ",
               "home_name": "Columbus Blue Jackets",
-              "home_record": "14-16-1",
+              "home_record": "14-17-1",
               "broadcast": "CBJHN"
             },
             {
@@ -2148,10 +2049,10 @@
               "time_label": "07:30 PM ET",
               "away": "TOR",
               "away_name": "Toronto Maple Leafs",
-              "away_record": "12-17-5",
+              "away_record": "12-17-6",
               "home": "NJD",
               "home_name": "New Jersey Devils",
-              "home_record": "25-8-0",
+              "home_record": "25-9-0",
               "broadcast": "ESPN+"
             },
             {
@@ -2170,7 +2071,7 @@
               "time_label": "09:00 PM ET",
               "away": "CAR",
               "away_name": "Carolina Hurricanes",
-              "away_record": "25-4-3",
+              "away_record": "26-4-3",
               "home": "UTA",
               "home_name": "Utah Mammoth",
               "home_record": "19-13-3",
@@ -3359,16 +3260,6 @@
           },
           {
             "rank": 9,
-            "team_name": "Cleveland Cavaliers",
-            "team_abbr": "CLE",
-            "wins": 10,
-            "losses": 15,
-            "win_pct": 0.4,
-            "games_back": 7.5,
-            "streak": "L3"
-          },
-          {
-            "rank": 10,
             "team_name": "Chicago Bulls",
             "team_abbr": "CHI",
             "wins": 10,
@@ -3378,7 +3269,7 @@
             "streak": "L1"
           },
           {
-            "rank": 11,
+            "rank": 10,
             "team_name": "Indiana Pacers",
             "team_abbr": "IND",
             "wins": 10,
@@ -3386,6 +3277,16 @@
             "win_pct": 0.4,
             "games_back": 7.5,
             "streak": "W1"
+          },
+          {
+            "rank": 11,
+            "team_name": "Cleveland Cavaliers",
+            "team_abbr": "CLE",
+            "wins": 10,
+            "losses": 16,
+            "win_pct": 0.385,
+            "games_back": 8.0,
+            "streak": "L4"
           },
           {
             "rank": 12,
@@ -3433,11 +3334,11 @@
             "rank": 1,
             "team_name": "San Antonio Spurs",
             "team_abbr": "SA",
-            "wins": 21,
+            "wins": 22,
             "losses": 5,
-            "win_pct": 0.808,
+            "win_pct": 0.815,
             "games_back": "-",
-            "streak": "W4"
+            "streak": "W5"
           },
           {
             "rank": 2,
@@ -3446,7 +3347,7 @@
             "wins": 19,
             "losses": 6,
             "win_pct": 0.76,
-            "games_back": 1.5,
+            "games_back": 2.0,
             "streak": "W1"
           },
           {
@@ -3456,7 +3357,7 @@
             "wins": 20,
             "losses": 7,
             "win_pct": 0.741,
-            "games_back": 1.5,
+            "games_back": 2.0,
             "streak": "W2"
           },
           {
@@ -3466,7 +3367,7 @@
             "wins": 19,
             "losses": 7,
             "win_pct": 0.731,
-            "games_back": 2.0,
+            "games_back": 2.5,
             "streak": "L2"
           },
           {
@@ -3476,7 +3377,7 @@
             "wins": 18,
             "losses": 9,
             "win_pct": 0.667,
-            "games_back": 3.5,
+            "games_back": 4.0,
             "streak": "W2"
           },
           {
@@ -3486,7 +3387,7 @@
             "wins": 15,
             "losses": 10,
             "win_pct": 0.6,
-            "games_back": 5.5,
+            "games_back": 6.0,
             "streak": "L3"
           },
           {
@@ -3496,7 +3397,7 @@
             "wins": 14,
             "losses": 10,
             "win_pct": 0.583,
-            "games_back": 6.0,
+            "games_back": 6.5,
             "streak": "W2"
           },
           {
@@ -3506,7 +3407,7 @@
             "wins": 13,
             "losses": 10,
             "win_pct": 0.565,
-            "games_back": 6.5,
+            "games_back": 7.0,
             "streak": "W1"
           },
           {
@@ -3516,7 +3417,7 @@
             "wins": 14,
             "losses": 11,
             "win_pct": 0.56,
-            "games_back": 6.5,
+            "games_back": 7.0,
             "streak": "L1"
           },
           {
@@ -3526,7 +3427,7 @@
             "wins": 13,
             "losses": 12,
             "win_pct": 0.52,
-            "games_back": 7.5,
+            "games_back": 8.0,
             "streak": "W2"
           },
           {
@@ -3536,7 +3437,7 @@
             "wins": 11,
             "losses": 14,
             "win_pct": 0.44,
-            "games_back": 9.5,
+            "games_back": 10.0,
             "streak": "W1"
           },
           {
@@ -3546,7 +3447,7 @@
             "wins": 8,
             "losses": 19,
             "win_pct": 0.296,
-            "games_back": 13.5,
+            "games_back": 14.0,
             "streak": "L1"
           },
           {
@@ -3556,7 +3457,7 @@
             "wins": 7,
             "losses": 20,
             "win_pct": 0.259,
-            "games_back": 14.5,
+            "games_back": 15.0,
             "streak": "L2"
           },
           {
@@ -3566,7 +3467,7 @@
             "wins": 5,
             "losses": 19,
             "win_pct": 0.208,
-            "games_back": 15.0,
+            "games_back": 15.5,
             "streak": "L4"
           },
           {
@@ -3576,7 +3477,7 @@
             "wins": 3,
             "losses": 21,
             "win_pct": 0.125,
-            "games_back": 17.0,
+            "games_back": 17.5,
             "streak": "L1"
           }
         ]
@@ -3609,15 +3510,15 @@
           },
           {
             "rank": 5,
-            "player": "Scottie Barnes",
-            "team": "TOR",
-            "value": 28.7
+            "player": "Stephen Curry",
+            "team": "GS",
+            "value": 29.4
           },
           {
             "rank": 6,
-            "player": "Stephen Curry",
-            "team": "GS",
-            "value": 28.6
+            "player": "Scottie Barnes",
+            "team": "TOR",
+            "value": 28.7
           },
           {
             "rank": 7,
@@ -3639,9 +3540,9 @@
           },
           {
             "rank": 10,
-            "player": "Donovan Mitchell",
-            "team": "CLE",
-            "value": 25.6
+            "player": "Cooper Flagg",
+            "team": "DAL",
+            "value": 25.7
           }
         ],
         "rebounds": [
@@ -3661,7 +3562,7 @@
             "rank": 3,
             "player": "Giannis Antetokounmpo",
             "team": "MIA",
-            "value": 12.6
+            "value": 12.7
           },
           {
             "rank": 4,
@@ -3677,59 +3578,59 @@
           },
           {
             "rank": 6,
-            "player": "Walker Kessler",
-            "team": "LAL",
-            "value": 11.2
+            "player": "Isaiah Hartenstein",
+            "team": "OKC",
+            "value": 11.1
           },
           {
             "rank": 7,
-            "player": "Isaiah Hartenstein",
-            "team": "OKC",
+            "player": "Walker Kessler",
+            "team": "LAL",
             "value": 11.1
           },
           {
             "rank": 8,
             "player": "Anthony Davis",
             "team": "WSH",
-            "value": 10.8
+            "value": 10.9
           },
           {
             "rank": 9,
-            "player": "Nikola Jokic",
-            "team": "DEN",
+            "player": "Moussa Diabate",
+            "team": "CHA",
             "value": 10.7
           },
           {
             "rank": 10,
-            "player": "Moussa Diabate",
-            "team": "CHA",
-            "value": 10.4
+            "player": "Nikola Jokic",
+            "team": "DEN",
+            "value": 10.7
           }
         ],
         "assists": [
           {
             "rank": 1,
-            "player": "Josh Giddey",
-            "team": "CHI",
-            "value": 9.0
-          },
-          {
-            "rank": 2,
             "player": "Nikola Jokic",
             "team": "DEN",
             "value": 8.9
           },
           {
-            "rank": 3,
-            "player": "Trae Young",
-            "team": "WSH",
+            "rank": 2,
+            "player": "Josh Giddey",
+            "team": "CHI",
             "value": 8.9
           },
           {
-            "rank": 4,
+            "rank": 3,
             "player": "Davion Mitchell",
             "team": "MIA",
-            "value": 8.6
+            "value": 8.8
+          },
+          {
+            "rank": 4,
+            "player": "Trae Young",
+            "team": "WSH",
+            "value": 8.8
           },
           {
             "rank": 5,
@@ -3751,21 +3652,21 @@
           },
           {
             "rank": 8,
-            "player": "Jusuf Nurkic",
-            "team": "UTAH",
-            "value": 7.7
-          },
-          {
-            "rank": 9,
             "player": "Franz Wagner",
             "team": "ORL",
             "value": 7.7
           },
           {
+            "rank": 9,
+            "player": "Alperen Sengun",
+            "team": "HOU",
+            "value": 7.5
+          },
+          {
             "rank": 10,
-            "player": "Immanuel Quickley",
-            "team": "TOR",
-            "value": 7.6
+            "player": "Jusuf Nurkic",
+            "team": "UTAH",
+            "value": 7.5
           }
         ]
       },
@@ -3774,14 +3675,6 @@
           "date": "2026-12-15",
           "day_label": "Tue",
           "games": [
-            {
-              "time": "01:00 AM",
-              "time_label": "01:00 AM",
-              "away": "SA",
-              "away_name": "San Antonio Spurs",
-              "home": "CLE",
-              "home_name": "Cleveland Cavaliers"
-            },
             {
               "time": "04:00 AM",
               "time_label": "04:00 AM",
